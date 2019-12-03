@@ -15,4 +15,17 @@ Embora seja possível instalar o Mininet de forma direta, nós recomendamos fort
 
     `$ git tag`
 
+* Selecione a versão estável mais recente:
+
+   `$ git checkout -b 2.2.2`
+
+* Acesse o diretório util/:
+
+   `$ cd util`
+
+* Execute o arquivo install.sh:
+
+   `$./install.sh -a`
+
+
 
