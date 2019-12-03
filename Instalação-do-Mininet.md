@@ -1,5 +1,9 @@
 Instalar o Mininet a partir do código fonte.
-_____________________________________________
-Testando
+____________________________________________
 
-______________________________________________
+Embora seja possível instalar o Mininet de forma direta, nós recomendamos fortemente que ele seja instalado em um ambiente controlado, neste caso uma maquina virtual.
+
+* Faça o download do código fonte no repositório:
+   $ git clone git://github.com/mininet/mininet
+
+
