@@ -32,6 +32,7 @@ Embora seja possível instalar o Mininet de forma direta, nós recomendamos fort
    `$ sudo mn`
 
 Caso a instalação tenha ocorrido sem nenhum erro, a tela abaixo será apresentada.
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/mininet.png)
 
 
 
