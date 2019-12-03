@@ -5,6 +5,14 @@ Embora seja possível instalar o Mininet de forma direta, nós recomendamos fort
 
 * Faça o download do código fonte no repositório:
   
-   $ git clone git://github.com/mininet/mininet
+   `$ git clone git://github.com/mininet/mininet`
+
+* Acesse o diretório mininet/:
+  
+    `$ cd mininet`
+
+* Liste as versões:
+
+    `$ git tag`
 
 
