@@ -27,5 +27,12 @@ Embora seja possível instalar o Mininet de forma direta, nós recomendamos fort
 
    `$./install.sh -a`
 
+* Após a instalação execute o mininet:
+
+   `$ sudo mn`
+
+Caso a instalação tenha ocorrido sem nenhum erro, a tela abaixo será apresentada.
+
+
 
 
