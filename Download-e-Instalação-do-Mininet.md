@@ -1,4 +1,4 @@
-Instalar o Mininet a partir do código fonte.
+### Instalar o Mininet a partir do código fonte.
 ____________________________________________
 
 Embora seja possível instalar o Mininet de forma direta, nós recomendamos fortemente que ele seja instalado em um ambiente controlado, neste caso uma maquina virtual.
@@ -35,5 +35,7 @@ Caso a instalação tenha ocorrido sem nenhum erro, a tela abaixo será apresent
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/mininet.png)
 
 
-
+### Download do Ambiente pronto do Mininet
+__________________________________________
+Também é possível baixar a imagem da maquina virtual do Mininet através do link: [Mininet VM](https://github.com/mininet/mininet/releases) 
 
