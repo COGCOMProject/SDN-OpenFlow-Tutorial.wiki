@@ -1,7 +1,14 @@
+Embora seja possível instalar o Mininet de forma direta, nós recomendamos fortemente que ele seja instalado em um ambiente controlado, neste caso uma maquina virtual.
+
+Existem duas maneiras para a aquisição do ambiente de emulação Mininet, a mais simples é através do download da maquina virtual pronta, a outra forma é configurar o seu próprio ambiente virtual e posteriormente instalar o Mininet.  
+
+### Download do Ambiente pronto do Mininet
+__________________________________________
+A imagem da maquina virtual do Mininet está disponível através do link: [Mininet VM](https://github.com/mininet/mininet/releases) 
+
+
 ### Instalar o Mininet a partir do código fonte.
 ____________________________________________
-
-Embora seja possível instalar o Mininet de forma direta, nós recomendamos fortemente que ele seja instalado em um ambiente controlado, neste caso uma maquina virtual.
 
 * Faça o download do código fonte no repositório:
   
@@ -35,7 +42,4 @@ Caso a instalação tenha ocorrido sem nenhum erro, a tela abaixo será apresent
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/mininet.png)
 
 
-### Download do Ambiente pronto do Mininet
-__________________________________________
-Também é possível baixar a imagem da maquina virtual do Mininet através do link: [Mininet VM](https://github.com/mininet/mininet/releases) 
 
