@@ -4,4 +4,5 @@ Para uma maior flexibilidade na utilização do Mininet, nós recomendamos acess
 
 O parâmetro -Y permite abrir recursos gráficos disponíveis na maquina virtual, como por exemplo o Wireshark.
 
+
     
