@@ -1,6 +1,6 @@
 Embora seja possível instalar o Mininet de forma direta, nós recomendamos fortemente que ele seja instalado em um ambiente controlado, neste caso uma maquina virtual.
 
-Existem duas maneiras para a aquisição do ambiente de emulação Mininet, a mais simples é através do download da maquina virtual pronta, a outra forma é configurar o seu próprio ambiente virtual e posteriormente instalar o Mininet.  
+Existem duas maneiras para a aquisição do ambiente de emulação Mininet, a mais simples é através do download da maquina virtual pronta, a outra forma é através da configuração do próprio ambiente virtual.  
 
 ### Download do Ambiente pronto do Mininet
 __________________________________________
