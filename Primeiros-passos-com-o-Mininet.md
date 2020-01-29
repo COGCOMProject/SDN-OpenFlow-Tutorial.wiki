@@ -12,7 +12,7 @@ O parâmetro -Y permite abrir recursos gráficos disponíveis na maquina virtual
 
 Por padrão o Mininet carrega uma topologia simples com um switch OpenFlow conectado ao controlador e dois hosts.
 
-![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/simple_topo.png)  
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/simple_topo.png | width=48)  
 
 Digite o comando help, para visualizar a lista de comandos disponíveis.
 
