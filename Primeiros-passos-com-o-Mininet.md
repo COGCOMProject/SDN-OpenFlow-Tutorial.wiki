@@ -9,3 +9,15 @@ O parâmetro -Y permite abrir recursos gráficos disponíveis na maquina virtual
 `sudo mn`
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/mininet.png)
+
+Por padrão o Mininet carrega uma topologia simples com um switch OpenFlow conectado ao controlador e dois hosts.
+
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/simple_topo.png)  
+
+Digite o comando help, para visualizar a lista de comandos disponíveis.
+
+`<mininet> help`
+
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/help.png) 
+
+Use o comando nodes
