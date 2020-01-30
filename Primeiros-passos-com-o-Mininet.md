@@ -10,19 +10,31 @@ Por padrão o Mininet carrega uma topologia simples com um switch OpenFlow conec
 
 ![teste](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/simple_topo.png)  
 
-É possível carregar outras topologias passando parâmetros no momento da execução da emulação, porém, em sua pesquisa, você possivelmente utilizará uma topologia própria. Assim, é importante aprender a criar as topologias (No capitulo tópico você aprenderá isso). 
+É possível carregar outras topologias passando parâmetros no momento da execução da emulação, porém, os seus experimentos possivelmente utilizarão uma topologia própria. Assim, é importante aprender a criar as topologias (No capitulo xxx você aprenderá isso). 
 
 ### Tornando-se familiar com o Mininet
 
-`sudo mn`
+Para iniciar a emulação digite: `sudo mn`
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/mininet.png)
 
+Os componentes da topologia simples apresentada na figura acima serão inicializados e ficará disponível uma interface de linha de comandos.
 
-Digite o comando help, para visualizar a lista de comandos disponíveis.
-
-`<mininet> help`
+Digite o comando `help`, para visualizar a lista de comandos disponíveis.
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/help.png) 
 
-Use o comando nodes
+A maioria dos comandos listados com o help serão utilizados para depuração da topologia ou testar a conectividade entre os nós.
+
+Abaixo segue a lista principal dos comandos utilizados:
+* `nodes`: Informa todos os nós pertencentes a topologia.
+* `ports`: Exibe a relação das portas dos switches com as interfaces de rede.
+* `links`: Exibe a conectividade entre os nós através das interfaces de rede.
+* `pingall`: Testa a conectividade entre todos os nós.
+* `switch`: Este comando permite ligar ou desligar um switch especifico.
+* `net` : Comando muito parecido com o links, porém, mais detalhado.
+Também é possível executar comandos específicos para um dos hosts, informando o nome o host
+
+
+
+
