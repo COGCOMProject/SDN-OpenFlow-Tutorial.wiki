@@ -27,13 +27,24 @@ Digite o comando `help`, para visualizar a lista de comandos disponíveis.
 A maioria dos comandos listados com o help serão utilizados para depuração da topologia ou testar a conectividade entre os nós.
 
 Abaixo segue a lista principal dos comandos utilizados:
+
 * `nodes`: Informa todos os nós pertencentes a topologia.
 * `ports`: Exibe a relação das portas dos switches com as interfaces de rede.
 * `links`: Exibe a conectividade entre os nós através das interfaces de rede.
 * `pingall`: Testa a conectividade entre todos os nós.
 * `switch`: Este comando permite ligar ou desligar um switch especifico.
 * `net` : Comando muito parecido com o links, porém, mais detalhado.
-Também é possível executar comandos específicos para um dos hosts, informando o nome o host
+
+Para executar comandos específicos para um dos hosts, informando o nome do host seguido do comando a ser executado. Por exemplo:
+
+* `h1 ifconfig`: Permite verificar o IP do host h1.
+* `h1 ping h2`: O host h1 realiza um ping para h2.
+
+Também é possível abrir um terminal separado para cada host, através do comando `xterm`.
+
+* `xterm h1 h2`: Abre um terminal para o host h1 e outro para o host h2.
+
+Com terminais individuais, você terá maquinas individuais para fazer o que quiser. Assim, é possível colocar uma maquina com servidor web e abrir um browser com a outra para acessar, é possivel compilar seus próprios sockets cliente e servidor para geração de trafego, é possível também usar a ferramenta `iperf` que já vem disponível para gerar trafego.
 
 
 
