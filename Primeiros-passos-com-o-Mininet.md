@@ -10,7 +10,7 @@ Por padrão o Mininet carrega uma topologia simples com um switch OpenFlow conec
 
 ![teste](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/simple_topo.png)  
 
-É possível carregar outras topologias passando parâmetros no momento da execução da emulação, porém, os seus experimentos possivelmente utilizarão uma topologia própria. Assim, é importante aprender a criar as topologias (No capitulo xxx você aprenderá isso). 
+É possível carregar outras topologias passando parâmetros no momento da execução da emulação, porém, possivelmente você terá que construir uma topologia que melhor se encaixe no seu experimento. (No capitulo xxx você aprenderá isso). 
 
 ### Tornando-se familiar com o Mininet
 
