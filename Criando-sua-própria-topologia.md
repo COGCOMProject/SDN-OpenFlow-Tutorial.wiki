@@ -1,9 +1,8 @@
 ## Topologia Simples
 
+Nesta sessão construiremos a topologia simples que foi utilizada nos exemplos anteriores, ela contem toda a estrutura necessária para a compreensão de como uma topologia pode ser construída.
 
 
-
-O ambiente de emulação Mininet, disponibiliza algumas topologias como exemplo para a realização dos testes. De qualquer forma, possivelmente você terá que construir uma topologia que melhor se encaixe no seu trabalho, por esta razão, nós iremos codificar todas as topologias utilizadas. 
     
 ```python
 #! /usr/bin/python
@@ -14,10 +13,13 @@ from mininet.link import TCLink
 from mininet.cli import CLI
 
 
-"Create a network"
+print "*** Create a network"
 net = Mininet(link=TCLink, switch=OVSKernelSwitch)
 
-print "Creating Nodes"
+print "*** Adding controller
+c1 = net.addController('c1', controller=Controller)
+
+print "Adding hosts and stations"
 h1 = net.addHost('h1', ip='10.0.0.1/8')
 h2 = net.addHost('h2', ip='10.0.0.2/8')
 
@@ -25,7 +27,7 @@ h2 = net.addHost('h2', ip='10.0.0.2/8')
 print "Creating Switch"
 s1 = net.addSwitch('s1')
 
-c1 = net.addController('c1', controller=Controller)
+
 
 print "Associating and creating links"
 net.addLink(h1, s1)
