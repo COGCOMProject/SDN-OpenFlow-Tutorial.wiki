@@ -15,7 +15,7 @@ Para executar este tutorial com segurança é esperado os seguintes conhecimento
 
 * Conhecimento básico de Linux e linha de comandos.
 * Conhecimento básico de programação e POO.
-* Conhecimento de Redes de Computadores de o TCP/IP.
+* Conhecimento de Redes de Computadores.
 
 _______________________________________________________________________________
 
