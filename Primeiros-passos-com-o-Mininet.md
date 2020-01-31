@@ -3,7 +3,7 @@ Para uma maior flexibilidade na utilização do Mininet, nós recomendamos acess
 `ssh -Y login@ip-maquina-virtual`
 
 O parâmetro -Y permite abrir recursos gráficos disponíveis na maquina virtual, como por exemplo o Wireshark.
-
+________________________________________________________________________________________
 ## Iniciando o ambiente de emulação do Mininet
 
 Por padrão o Mininet carrega uma topologia simples com um switch OpenFlow conectado ao controlador e dois hosts, conforme é apresentado na figura abaixo.
@@ -11,7 +11,7 @@ Por padrão o Mininet carrega uma topologia simples com um switch OpenFlow conec
 ![teste](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/simple_topo.png)  
 
 É possível carregar outras topologias passando parâmetros no momento da execução da emulação, porém, possivelmente você terá que construir uma topologia que melhor se encaixe no seu experimento. (No capitulo xxx você aprenderá isso). 
-
+_________________________________________________________________________________________
 ### Tornando-se familiar com o Mininet
 
 Para iniciar a emulação digite: `sudo mn`
