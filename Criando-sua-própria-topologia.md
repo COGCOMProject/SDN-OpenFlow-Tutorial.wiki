@@ -35,8 +35,6 @@ print "Adding switch"
 print "s1"
 s1 = net.addSwitch('s1')
 
-
-
 print "Adding links"
 net.addLink(h1, s1)
 net.addLink(h2, s1)
