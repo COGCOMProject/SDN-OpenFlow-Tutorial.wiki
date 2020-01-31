@@ -1,8 +1,14 @@
 ## Topologia Simples
 
-Nesta sessão construiremos a topologia simples que foi utilizada nos exemplos anteriores, ela contem toda a estrutura necessária para a compreensão de como uma topologia pode ser construída.
+Nesta sessão construiremos a topologia simples que foi utilizada nos exemplos anteriores, ela contem toda a estrutura necessária para a compreensão de como uma topologia pode ser implementada.
 
+A API do Mininet usa por padrão a linguagem Python. Assim, todos os exemplos fornecidos neste tutorial será escrito em Python. Embora a linguagem Python seja simples de aprender e programar, é esperado que quem for utilizar o ambiente de emulação tenha uma compreensão minima de programação e POO.  
 
+### Criando a Topologia Simples
+
+No prompt de comandos da maquina virtual digite o comando `touch simple_topo.py`, para criar o arquivo texto da topologia.
+Abra o arquivo, com um editor de texto (VIM, namo, pico, etc.) (Você pode instalar um editor de texto modo gráfico, como o geany ou qualquer outro da sua escolha). 
+Adicione o código fonte abaixo no arquivo texto e salve.
     
 ```python
 #! /usr/bin/python
@@ -45,3 +51,4 @@ CLI(net)
 print "Stopping network"
 net.stop()
 ```
+
