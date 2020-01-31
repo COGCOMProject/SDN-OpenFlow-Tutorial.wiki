@@ -19,17 +19,19 @@ net = Mininet(link=TCLink, switch=OVSKernelSwitch)
 print "*** Adding controller
 c1 = net.addController('c1', controller=Controller)
 
-print "Adding hosts and stations"
+print "Adding hosts"
+print "h1 h2"
 h1 = net.addHost('h1', ip='10.0.0.1/8')
 h2 = net.addHost('h2', ip='10.0.0.2/8')
 
 
-print "Creating Switch"
+print "Adding switch"
+print "s1"
 s1 = net.addSwitch('s1')
 
 
 
-print "Associating and creating links"
+print "Adding links"
 net.addLink(h1, s1)
 net.addLink(h2, s1)
 
