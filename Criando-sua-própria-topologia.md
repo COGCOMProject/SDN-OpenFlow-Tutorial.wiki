@@ -30,7 +30,6 @@ print "h1 h2"
 h1 = net.addHost('h1', ip='10.0.0.1/8')
 h2 = net.addHost('h2', ip='10.0.0.2/8')
 
-
 print "Adding switch"
 print "s1"
 s1 = net.addSwitch('s1')
@@ -49,4 +48,5 @@ CLI(net)
 print "Stopping network"
 net.stop()
 ```
+
 
