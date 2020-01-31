@@ -29,16 +29,31 @@ A maioria dos comandos listados com o help serão utilizados para depuração da
 Abaixo segue a lista principal dos comandos utilizados:
 
 * `nodes`: Informa todos os nós pertencentes a topologia.
+
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/nodes.png)
+
 * `ports`: Exibe a relação das portas dos switches com as interfaces de rede.
 * `links`: Exibe a conectividade entre os nós através das interfaces de rede.
 * `pingall`: Testa a conectividade entre todos os nós.
 * `switch`: Este comando permite ligar ou desligar um switch especifico.
 * `net` : Comando muito parecido com o links, porém, mais detalhado.
 
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/net.png)
+
+* `dump`: Apresenta informações detalhadas de quais processos estão executando cada nó.
+
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/dump.png)
+
+
 Para executar comandos específicos para um dos hosts, informando o nome do host seguido do comando a ser executado. Por exemplo:
 
 * `h1 ifconfig`: Permite verificar o IP do host h1.
+
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/if%20config.png)
+
 * `h1 ping h2`: O host h1 realiza um ping para h2.
+
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ping.png)
 
 Também é possível abrir um terminal separado para cada host, através do comando `xterm`.
 
