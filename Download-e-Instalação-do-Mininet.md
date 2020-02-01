@@ -6,7 +6,8 @@ A imagem da maquina virtual do Mininet está disponível através do link: [Mini
 
 
 ### Instalar o Mininet a partir do código fonte.
-____________________________________________
+
+Assumindo que já instalou uma maquina virtual Linux, siga os procedimentos abaixo.
 
 * Faça o download do código fonte no repositório:
   
