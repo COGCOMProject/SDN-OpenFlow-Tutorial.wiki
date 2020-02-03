@@ -1,15 +1,15 @@
 # Bem vindo ao tutorial de SDN - OpenFlow
 ------------------------------------------------------------------------------------------------------------
-Este material visa oferecer uma abordagem simplificada e direta para a experimentação em redes definidas por software através do ambiente de emulação de redes Mininet. Nós esperamos que através dele, uma pessoa que nunca teve contado com o Mininet consiga rapidamente se tornar produtivo.
+Este material visa oferecer uma abordagem simplificada e direta para a experimentação em redes definidas por software através do ambiente de emulação Mininet. Nós esperamos que através dele você consiga rapidamente se tornar produtivo.
 ________________________________________________________________________________
 ## Requisitos
 
 ### Hardware
-Como o Mininet será instalada em uma maquina virtual, nós recomendamos que utilize um sistema operacional da sua escolha de 64 bits e com o minimo de 4GB de memória RAM. 
+O Mininet será instalado em uma maquina virtual Linux. Por esta razão, nós recomendamos que utilize um computador com o minimo de 4GB de memória RAM.
 
 ### Conhecimento minimo necessário
 
-Nós tentamos reduzir ao máximo o nível de complexidade deste tutorial, porém, alguns conhecimentos prévios tornarão sua jornada ainda mais fácil.
+Nós tentamos reduzir ao máximo o nível de complexidade deste tutorial, porém, alguns conhecimentos prévios tornarão sua jornada mais fácil.
 
 Para executar este tutorial com segurança é esperado os seguintes conhecimentos:
 
