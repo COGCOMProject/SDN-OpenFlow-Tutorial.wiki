@@ -14,6 +14,11 @@ Por padrão o Mininet carrega uma topologia simples com um switch OpenFlow conec
 _________________________________________________________________________________________
 ### Tornando-se familiar com o Mininet
 
+Existem várias maneiras de executar o Mininet, nesta seção usaremos o comando **mn**. Na próxima seção, executaremos a partir do código fonte.
+
+Como o comando **mn** faz alterações no Kernel do Linux, sempre que ele for executado, será necessário executar como super usuário (root). 
+
+
 Para iniciar a emulação digite: `sudo mn`
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/mininet.png)
