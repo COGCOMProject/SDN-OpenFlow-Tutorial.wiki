@@ -68,7 +68,7 @@ Com terminais individuais, você terá maquinas individuais para fazer o que qui
 
 O comando **mn -C**, limpa as informações de processos da emulação anterior. Muitas vezes ao sair do CLI do Mininet com o comando **exit**, alguns processos ficam ativos, o que impede executar uma nova emulação. Caso isto ocorra, basta executar o comando mencionado.
 
-Executando uma topologia simples com 4 hosts:
+Executando uma topologia simples com 4 hosts.
 
 `sudo mn --topo single, 4`
 
