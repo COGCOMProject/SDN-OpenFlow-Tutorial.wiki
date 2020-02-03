@@ -8,7 +8,7 @@ ________________________________________________________________________________
 
 Por padrão o Mininet carrega uma topologia simples com um switch OpenFlow conectado ao controlador e dois hosts, conforme é apresentado na figura abaixo.
 
-![teste](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/simple_topo.png)  
+![teste](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/simple_topo2.png)  
 
 É possível carregar outras topologias passando parâmetros no momento da execução da emulação, porém, possivelmente você terá que construir uma topologia que melhor se encaixe ao seu experimento. No capitulo [Criando sua própria topologia](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Criando-sua-pr%C3%B3pria-topologia), você aprenderá isso. 
 _________________________________________________________________________________________
