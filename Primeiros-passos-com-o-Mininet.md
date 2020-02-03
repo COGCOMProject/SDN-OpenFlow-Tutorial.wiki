@@ -66,7 +66,15 @@ Também é possível abrir um terminal separado para cada host, através do coma
 
 Com terminais individuais, você terá maquinas individuais para fazer o que quiser. Assim, é possível colocar uma maquina com servidor web e abrir um browser com a outra para acessar, é possivel compilar seus próprios sockets cliente e servidor para geração de trafego, é possível também usar a ferramenta `iperf` que já vem disponível para gerar trafego.
 
+O comando **mn -C**, limpa as informações de processos da emulação anterior. Muitas vezes ao sair do CLI do Mininet com o comando **exit**, alguns processos ficam ativos, o que impede executar uma nova emulação. Caso isto ocorra, basta executar o comando mencionado.
 
+Executando uma topologia simples com 4 hosts:
+
+`sudo mn --topo single, 4`
+
+Ao executar o comando, a topologia abaixo é emulada.
+
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/simple_topo4.png)
 
 _________________________________________________________________________________________________________________
 
