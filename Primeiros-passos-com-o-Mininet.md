@@ -60,11 +60,31 @@ Para executar comandos específicos para um dos hosts, informando o nome do host
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ping.png)
 
-Também é possível abrir um terminal separado para cada host, através do comando `xterm`.
+O comando **xterm** é utilizado para abrir um terminal individual para cada host.
 
 * `xterm h1 h2`: Abre um terminal para o host h1 e outro para o host h2.
 
-Com terminais individuais, você terá maquinas individuais para fazer o que quiser. Assim, é possível colocar uma maquina com servidor web e abrir um browser com a outra para acessar, é possivel compilar seus próprios sockets cliente e servidor para geração de trafego, é possível também usar a ferramenta `iperf` que já vem disponível para gerar trafego.
+Com terminais individuais, você terá maquinas individuais para fazer o que quiser. Assim, é possível colocar uma maquina com servidor web e abrir um browser com a outra para acessar, é possível compilar seus próprios sockets cliente e servidor para geração de trafego, é possível também usar a ferramenta **iperf** que já vem disponível para gerar trafego.
+
+Abaixo segue o exemplo da utilização individual dos terminais de h1 e h2:
+
+* Verificando o endereço de IP com o comando `if config`
+
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/xterm_ifconfig.png)
+
+* Testando a conectividade através do `ping`
+
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/xterm_ping.png)
+
+* Testando o conectividade com o gerador de trafego **iperf**
+
+Primeiramente será necessário colocar h1 como servidor através do comando `iper -s`.
+Em seguida conecte ao servidor através do comendo `iperf -c 10.0.0.1`
+
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/iperf.png)
+
+
+
 
 O comando **mn -C**, limpa as informações de processos da emulação anterior. Muitas vezes ao sair do CLI do Mininet com o comando **exit**, alguns processos ficam ativos, o que impede executar uma nova emulação. Caso isto ocorra, basta executar o comando mencionado.
 
