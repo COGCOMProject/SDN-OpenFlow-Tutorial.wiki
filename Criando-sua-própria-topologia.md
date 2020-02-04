@@ -7,8 +7,7 @@ A API do Mininet usa por padrão a linguagem Python. Assim, todos os exemplos fo
 ### Criando a Topologia Simples
 
 No prompt de comandos da maquina virtual digite o comando `touch simple_topo.py`, para criar o arquivo texto da topologia.
-Abra o arquivo, com um editor de texto (VIM, namo, pico, etc.) (Você pode instalar um editor de texto modo gráfico, como o geany ou qualquer outro da sua escolha). 
-Adicione o código fonte abaixo no arquivo texto e salve.
+Abra o arquivo, o editor de texto geany através do comando, `geany simple_topo.py &`, insira o código fonte abaixo no editor de texto e salve.
     
 ```python
 #! /usr/bin/python
@@ -22,7 +21,7 @@ from mininet.cli import CLI
 print "*** Create a network"
 net = Mininet(link=TCLink, switch=OVSKernelSwitch)
 
-print "*** Adding controller
+print "*** Adding controller"
 c1 = net.addController('c1', controller=Controller)
 
 print "Adding hosts"
@@ -49,4 +48,6 @@ print "Stopping network"
 net.stop()
 ```
 
+_____________________________________________________________________
 
+Após salvar 
