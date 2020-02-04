@@ -6,8 +6,17 @@ A API do Mininet usa por padrão a linguagem Python. Assim, todos os exemplos fo
 
 ### Criando a Topologia Simples
 
-No prompt de comandos da maquina virtual digite o comando `touch simple_topo.py`, para criar o arquivo texto da topologia.
-Abra o arquivo, o editor de texto geany através do comando, `geany simple_topo.py &`, insira o código fonte abaixo no editor de texto e salve.
+Para criar uma nova topologia.
+
+* `touch simple_topo.py`.
+
+Após digitar o comando o arquivo texto da topologia será criado.
+
+Para abrir o arquivo com o editor de texto geany.
+
+`geany simple_topo.py &`
+
+ insira o código fonte abaixo no editor de texto e salve.
     
 ```python
 #! /usr/bin/python
