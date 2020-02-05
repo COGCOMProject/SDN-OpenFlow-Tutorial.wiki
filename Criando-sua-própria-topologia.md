@@ -141,4 +141,4 @@ ________________________________________________________________________________
 ## Desafio
 
 No final da ultima seção, nós mostramos como executar uma topologia simples com 4 hosts (**h1**, **h2**, **h3** e **h4**).
-Modifique o código fonte acima e adicione **h3** e **h4** a topologia e seus respectivos links ao switch. 
+Modifique o código fonte acima e adicione **h3** e **h4** a topologia e seus respectivos links ao switch, para criar a mesma topologia. 
