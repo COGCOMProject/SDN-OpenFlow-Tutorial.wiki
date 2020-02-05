@@ -130,7 +130,7 @@ ___________________________________________________________
 
 * **Topologia simples com 4 hosts**
 
-`sudo mn --topo single, 4`
+`sudo mn --topo=single,4`
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/simple_topo4.png)
 
