@@ -1,9 +1,9 @@
-Para usuários Windows:
+### Para usuários Windows:
 
 Inicie a máquina virtual (start).
 
 
-Para usuários Linux:
+### Para usuários Linux:
 
 Para uma maior flexibilidade na utilização do Mininet, nós recomendamos acessar o ambiente através de uma conexão SSH.
 
