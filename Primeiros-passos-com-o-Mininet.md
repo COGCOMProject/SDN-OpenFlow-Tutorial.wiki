@@ -22,6 +22,8 @@ Option: SSH/X11 - Enable X11 forwarding
 
 login/ password: mininet
 
+inicie o Mininet (vá para seção de inicialização do Mininet).
+
 
 ### Para usuários Linux:
 
