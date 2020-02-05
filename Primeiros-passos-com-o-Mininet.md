@@ -72,6 +72,8 @@ Abaixo segue a lista principal dos comandos utilizados:
 
 * `nodes`: Informa todos os nós pertencentes a topologia.
 
+![TESTE JOBRTO](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/nodes.png)
+
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/nodes.png)
 
 * `ports`: Exibe a relação das portas dos switches com as interfaces de rede.
@@ -80,6 +82,8 @@ Abaixo segue a lista principal dos comandos utilizados:
 * `switch`: Este comando permite ligar ou desligar um switch especifico.
 * `net` : Comando muito parecido com o links, porém, mais detalhado.
 * `exit`: O comando exit sai da emulação.
+
+
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/net.png)
 
