@@ -12,6 +12,8 @@ $ ifconfig --> lista endereços
 
 $ sudo dhclient ---> define o IP  de todas as interfaces criadas
 
+Faça SSH com eth1 usando o putty (instale o Putty se necessário).
+
 
 ### Para usuários Linux:
 
