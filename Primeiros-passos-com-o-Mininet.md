@@ -2,6 +2,14 @@
 
 Inicie a máquina virtual (start).
 
+Login: mininet
+Password: mininet
+
+Verifique e anote os endereços IP das interfaces para SSH (terminal Virtual) e outros usos.
+
+$ ifconfig --> lista endereços
+$ sudo dhclient ---> define o IP  de todas as interfaces criadas
+
 
 ### Para usuários Linux:
 
