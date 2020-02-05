@@ -22,7 +22,7 @@ Option: SSH/X11 - Enable X11 forwarding
 
 login/ password: mininet
 
-Vá para seção de inicialização do Mininet, inicie o programa, teste seus diversos comandos e crie algumas topologias.
+Vá para seção **Iniciando o ambiente de emulação do Mininet**, inicie o programa, teste seus diversos comandos e crie algumas topologias.
 
 
 ### Para usuários Linux:
