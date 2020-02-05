@@ -10,9 +10,9 @@ Verifique e anote os endereços IP das interfaces para SSH (terminal Virtual) e 
 
 $ ifconfig --> lista endereços
 
-$ sudo dhclient ---> define o IP  de todas as interfaces criadas
+$ sudo dhclient ---> define o IP  de todas as interfaces criadas na máquina virtual
 
-Para maior comodidade crie um novo console (SSH) com eth0 ou eth1 usando o Putty (instale o Putty se necessário).
+Para maior comodidade, crie um novo console (SSH) com eth0 ou eth1 usando o Putty (instale o Putty se necessário).
 
 **Parâmetros de configuração do Putty**:
 
