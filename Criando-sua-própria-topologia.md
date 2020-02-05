@@ -135,3 +135,10 @@ Esta linha é responsável por criar e manter a interface de linha de comando do
 net.stop()
 ```
 Está linha garante que ao digitar o comando exit no Mininet, todas as instâncias de processos sejam finalizadas.
+
+___________________________________________________________________________________________
+
+## Desafio
+
+No final da ultima seção, nós mostramos como executar uma topologia simples com 4 hosts (**h1**, **h2**, **h3** e **h4**).
+Modifique o código fonte acima e adicione **h3** e **h4** a topologia e seus respectivos links ao switch. 
