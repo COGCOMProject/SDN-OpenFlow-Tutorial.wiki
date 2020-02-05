@@ -6,6 +6,8 @@ A imagem da maquina virtual do Mininet está disponível através do link: [Mini
 
 Baixe a imagem, click na imagem .ofv (Virtual Box) e importe a imagem.
 
+Crie um novo adaptador (configuração - rede): Adapter 2 - Host-Only Adapter.
+
 Vá para a próxima página - [Próxima página](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Primeiros-passos-com-o-Mininet).
 
 
