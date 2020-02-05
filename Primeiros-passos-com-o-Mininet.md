@@ -125,14 +125,27 @@ Em seguida conecte ao servidor através do comendo `iperf -c 10.0.0.1`
 
 
 O comando **mn -C**, limpa as informações de processos da emulação anterior. Muitas vezes ao sair do CLI do Mininet com o comando **exit**, alguns processos ficam ativos, o que impede executar uma nova emulação. Caso isto ocorra, basta executar o comando mencionado.
+___________________________________________________________
+## Executando outras topologias
 
-Executando uma topologia simples com 4 hosts.
+* **Topologia simples com 4 hosts**
 
 `sudo mn --topo single, 4`
 
-Ao executar o comando, a topologia abaixo é emulada.
-
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/simple_topo4.png)
+
+* **Topologia linear**
+
+`sudo mn --topo=linear,5`
+
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/linear.png)
+
+* **Topologia em arvore**
+
+`sudo mn --topo=tree,4`
+
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/arvore.png)
+
 
 _________________________________________________________________________________________________________________
 
