@@ -25,7 +25,7 @@ login/ password: mininet
 Vá para seção **Iniciando o ambiente de emulação do Mininet**, inicie o programa, teste seus diversos comandos e crie algumas topologias.
 
 
-**Instalação do Wireshark (visualização do tráfego e comandos OpenFlow) (opcional)**
+**Instalação do Wireshark (visualização do tráfego e comandos OpenFlow)**
 
 Instale o Xming. Execute o Xming que ficara rodando em background.
 
