@@ -2,7 +2,7 @@ Existem duas maneiras para a aquisição do ambiente de emulação Mininet, a ma
 
 ### Opção 01 - Download do Ambiente pronto do Mininet (recomendada)
 __________________________________________
-A imagem da maquina virtual do Mininet está disponível através do link: [Mininet VM](https://github.com/mininet/mininet/releases) 
+A imagem da maquina virtual do Mininet está disponível através do link: [Mininet VM](https://github.com/mininet/mininet/releases). Baixe a imagem, instale e vá para a próxima página.
 
 
 ### Opção 02 - Instalar o Mininet a partir do código fonte.
