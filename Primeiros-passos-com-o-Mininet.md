@@ -12,11 +12,13 @@ $ ifconfig --> lista endereços
 
 $ sudo dhclient ---> define o IP  de todas as interfaces criadas
 
-Para maior comodidade crie um terminal virtual (SSH) com eth1 usando o Putty (instale o Putty se necessário).
+Para maior comodidade crie um novo consolemini (SSH) com eth1 usando o Putty (instale o Putty se necessário).
 
 Parâmetros de configuração do Putty:
 
+Host name (or IP Address): IP do eth0 ou eth1
 
+Option: SSH/X11 - Enable X11 forwarding
 
 
 ### Para usuários Linux:
