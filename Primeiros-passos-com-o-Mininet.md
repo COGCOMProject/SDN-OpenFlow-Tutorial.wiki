@@ -72,7 +72,6 @@ Abaixo segue a lista principal dos comandos utilizados:
 
 * `nodes`: Informa todos os nós pertencentes a topologia.
 
-![TESTE JOBRTO](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/nodes.png)
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/nodes.png)
 
