@@ -20,6 +20,8 @@ Host name (or IP Address): IP do eth0 ou eth1
 
 Option: SSH/X11 - Enable X11 forwarding
 
+login/ password: mininet
+
 
 ### Para usuários Linux:
 
