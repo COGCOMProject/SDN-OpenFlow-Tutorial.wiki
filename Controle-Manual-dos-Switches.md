@@ -4,7 +4,10 @@ Faça uma nova conexão SSH, para que a emulação seja executada em uma das con
 
 Todo processo de utilização do switch seja para coleta de informações ou para inserção de alguma regra de controle, será realizado através do comando **ovs-ofctl**.  
 
+Para os comandos apresentados aqui, assumiremos que estamos emulando a topologia simples. Assim o único switch presente é o **s1** e também temos os hots **h1** e **h2**
+
 ### Coletando informações do switch
+
 
 * **Para exibir informações básicas do switche**
 
@@ -14,6 +17,19 @@ Todo processo de utilização do switch seja para coleta de informações ou par
 
 `ovs-ofctl dump-ports s1`
 
-* **Para exibir as entradas na tebela de fluxo**
+* **Para exibir as entradas na tabela de fluxo**
 
 `ovs-ofctl dump-flows s1`
+
+### Adicionando e removendo entradas no switch
+
+* **Para adicionar uma entrada de fluxo de h1 para h2**
+
+`ovs-ofctl add-flow s1 in_port=1,actions=output:2`
+
+* **Para remover a entrada de fluxo adicionada acima**
+`ovs-ofctl del-flows s1`
+
+
+
+
