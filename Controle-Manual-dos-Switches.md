@@ -28,8 +28,12 @@ OBS: Para os comandos apresentados aqui, assumiremos que estamos emulando a topo
 `ovs-ofctl add-flow s1 in_port=1,actions=output:2`
 
 * **Para remover a entrada de fluxo adicionada acima**
-`ovs-ofctl del-flows s1`
 
+`ovs-ofctl del-flows s1 in_port=1`
+
+* **para remover todas as entradas de fluxo da tabela de fluxo**
+
+`ovs-ofctl del-flows s1`
 
 
 
