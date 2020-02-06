@@ -41,6 +41,10 @@ OBS: Para os comandos apresentados aqui, assumiremos que estamos emulando a topo
 
 `ovs-ofctl add-flow s1 hard_timeout=30,in_port=1,actions=output:2`
 
+* **para dropar um pacote vindo da porta 1 do switch com 30 segundos de timeout**
+
+`ovs-ofctl add-flow s1 hard_timeout=30,in_port=1,actions=drop`
+
 * **Para remover a entrada de fluxo através do match**
 
 `ovs-ofctl del-flows s1 in_port=1`
