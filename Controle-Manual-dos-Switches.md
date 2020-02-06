@@ -12,7 +12,7 @@ Para ter acesso ao switch para ter informações ou fazer alterações é necess
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ovs-ofctl%20help.png)
 
-
+https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ping_entry.png
 
 OBS: Para os comandos apresentados aqui, assumiremos que estamos emulando a topologia simples. Assim o único switch presente é o **s1** e também temos os hots **h1** e **h2**
 
@@ -31,7 +31,7 @@ OBS: Para os comandos apresentados aqui, assumiremos que estamos emulando a topo
 
 `ovs-ofctl dump-flows s1`
 
-### Adicionando e removendo entradas no switch
+### Adicionando e removendo entradahttps://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ping_entry.pngs no switch
 
 * **Para adicionar uma entrada de fluxo de h1 para h2**
 
@@ -100,6 +100,16 @@ Vamos testar a conectividade novamente com o comando `h1 ping -c 3 h2`
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ping_entry.png)
 
+
+_________________________________________________________________________________________________
+
+## Desafio
+
+1. Execute a topologia linear e adicione regras de comunicação entre **h1** e **h3** e também entre **h2** e **h5**
+
+Observe que em cada switch do caminho é necessário adicionar uma entrada referente a regra.
+
+2. Execute a topologia em arvore e adicione gregas de comunicação entre **h1** e **h16**  
 
 
 
