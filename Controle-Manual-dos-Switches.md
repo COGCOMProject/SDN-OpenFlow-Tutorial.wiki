@@ -2,7 +2,17 @@
 
 Faça uma nova conexão SSH, para que a emulação seja executada em uma das conexões e o gerenciamento do swtich seja realizado em outra.
 
-Todo processo de utilização do switch seja para coleta de informações ou para inserção de alguma regra de controle, será realizado através do comando **ovs-ofctl**.  
+Todo processo de utilização do switch seja para coleta de informações ou para inserção de alguma regra de controle, será realizado através do comando **ovs-ofctl**.
+
+Para ter acesso ao switch para ter informações ou fazer alterações é necessário estar como super usuário. Assim digite o comando `sudo su` antes de executar qualquer outro comando.
+
+* **Para saber mais informações do comando ovs-ofctl**
+
+`ovs-ofctl --help`
+
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ovs-ofctl%20help.png)
+
+
 
 OBS: Para os comandos apresentados aqui, assumiremos que estamos emulando a topologia simples. Assim o único switch presente é o **s1** e também temos os hots **h1** e **h2**
 
