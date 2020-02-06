@@ -140,6 +140,8 @@ ________________________________________________________________________________
 
 ## Desafio
 
-No final da ultima seção, nós mostramos como executar uma topologia simples com 4 hosts, uma topologia linear e outra em arvore. Com base do código acima crie as 3 topologias apresentadas na seção anterior.
+No final da ultima seção, nós mostramos como executar através do comando **mn**, as topologias simples com 4 hosts, linear e arvore. Com base do código acima crie as 3 topologias apresentadas na seção anterior.
 
 _______________________________________________________________________________________________
+
+[Página anterior](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Primeiros-passos-com-o-Mininet) - [Página inicial](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki) - [Próxima pagina](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Controle-Manual-dos-Switches)
