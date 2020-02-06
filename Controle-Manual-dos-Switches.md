@@ -4,7 +4,7 @@ Faça uma nova conexão SSH, para que a emulação seja executada em uma das con
 
 Todo processo de utilização do switch seja para coleta de informações ou para inserção de alguma regra de controle, será realizado através do comando **ovs-ofctl**.  
 
-Para os comandos apresentados aqui, assumiremos que estamos emulando a topologia simples. Assim o único switch presente é o **s1** e também temos os hots **h1** e **h2**
+OBS: Para os comandos apresentados aqui, assumiremos que estamos emulando a topologia simples. Assim o único switch presente é o **s1** e também temos os hots **h1** e **h2**
 
 ### Coletando informações do switch
 
