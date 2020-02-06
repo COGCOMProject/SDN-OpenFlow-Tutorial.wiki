@@ -54,4 +54,40 @@ OBS: Para os comandos apresentados aqui, assumiremos que estamos emulando a topo
 `ovs-ofctl del-flows s1`
 
 
+____________________________________________________________________
+
+## Colocando em pratica os comandos apresentados acima
+
+Inicialmente, vamos executar a topologia simples sem o controlador.
+
+`sudo mn --controller=none`
+
+Faça uma nova conexão ssh ao ambiente de emulação e execute o comando `sudo su` para se tornar super usuário.
+
+Execute o comando `ovs-ofctl dump-flows s1` para visualizar a tabela de fluxo do switch.
+
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/flows_no_entry.png)
+
+Observe que a tabela de fluxo esta vazia.
+
+Execute o comando `h1 ping -c3 h2` na emulação para testar a conexão.
+
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ping_no_connection.png)
+
+Como não existem entradas na tabela de fluxo, **h1** não consegue se comunicar com **h2**
+
+Vamos adicionar as entradas na tabela de fluxo de **h1** para **h2** e **h2** para **h1**, para isso precisamos saber em quais portas do switch os hots estão conectados. 
+No CLI do Mininet digite os comandos `links` e depois `ports`
+
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/links_ports.png)
+
+* Com o comando **links** é possível visualizar em que interface do switch os hots estão conectados.
+* Com o comando **ports** é possível associar as portas do switch com as interfaces.
+
+Agora sabemos que **h1** está conectado à porta 1 e **h2** à porta 2. 
+
+
+
+
+
 
