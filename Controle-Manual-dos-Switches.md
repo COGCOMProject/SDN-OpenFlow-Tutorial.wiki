@@ -37,7 +37,11 @@ OBS: Para os comandos apresentados aqui, assumiremos que estamos emulando a topo
 
 `ovs-ofctl add-flow s1 in_port=1,actions=output:2`
 
-* **Para remover a entrada de fluxo adicionada acima**
+* **Para adicionar uma entrada de fluxo de h1 para h2 com timeout**
+
+`ovs-ofctl add-flow s1 hard_timeout=30,in_port=1,actions=output:2`
+
+* **Para remover a entrada de fluxo através do match**
 
 `ovs-ofctl del-flows s1 in_port=1`
 
