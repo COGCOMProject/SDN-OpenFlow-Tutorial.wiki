@@ -84,7 +84,23 @@ No CLI do Mininet digite os comandos `links` e depois `ports`
 * Com o comando **links** é possível visualizar em que interface do switch os hots estão conectados.
 * Com o comando **ports** é possível associar as portas do switch com as interfaces.
 
-Agora sabemos que **h1** está conectado à porta 1 e **h2** à porta 2. 
+Agora sabemos que **h1** está conectado à porta 1 e **h2** à porta 2. assim, podemos adicionar as entradas na tabela de fluxo.
+
+`ovs-ofctl add-flow s1 in_port=1,actions=output:2`
+
+`ovs-ofctl add-flow s1 in_port=2,actions=output:1`
+
+Verificando novamente as entradas na tabela de fluxo `ovs-ofctl dump-flows s1`
+
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/flows_entry.png)
+
+* A tabela de fluxo apresenta as regras que adicionamos anteriormente.
+
+Vamos testar a conectividade novamente com o comando `h1 ping -c 3 h2`
+
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ping_entry.png)
+
+
 
 
 
