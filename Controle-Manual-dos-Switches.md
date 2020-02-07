@@ -12,7 +12,7 @@ Para ter acesso ao switch para ter informações ou fazer alterações é necess
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ovs-ofctl%20help.png)
 
-https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ping_entry.png
+
 
 OBS: Para os comandos apresentados aqui, assumiremos que estamos emulando a topologia simples. Assim o único switch presente é o **s1** e também temos os hots **h1** e **h2**
 
