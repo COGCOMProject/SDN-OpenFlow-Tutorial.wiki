@@ -19,15 +19,15 @@ OBS: Para os comandos apresentados aqui, assumiremos que estamos emulando a topo
 ### Coletando informações do switch
 
 
-* **Para exibir informações básicas do switche**
+* **Para exibir informações básicas do switch**
 
 `ovs-ofctl show s1`
 
-* **Para exibir estatistas das portas do switch**
+* **Para exibir estatísticas das portas do switch**
 
 `ovs-ofctl dump-ports s1`
 
-* **Para exibir as entradas na tabela de fluxo**
+* **Para exibir as entradas da tabela de fluxo**
 
 `ovs-ofctl dump-flows s1`
 
