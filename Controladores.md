@@ -10,7 +10,11 @@ Um controlador OpenFlow é o mecanismo inteligente logicamente centralizado, uti
 
 ## POX Controller
 
-Existe uma infinidade de controladores, porém utilizaremos o **POX** que vem instalado no Mininet por padrão. 
+Existe uma infinidade de controladores, porém, utilizaremos o **POX**, já que ele utiliza a linguagem Python e vem instalado no Mininet por padrão.
+
+
+
+ 
 
  
 
