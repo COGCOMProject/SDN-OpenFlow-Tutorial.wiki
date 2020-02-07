@@ -1,3 +1,3 @@
 # Criando seus próprios controladores 
 
-Nesta seção nós construiremos nosso próprio controlador.
+Esta, possivelmente é a seção mais importante deste tutorial, nela você aprenderá a construir e executar seu próprio controlador.
