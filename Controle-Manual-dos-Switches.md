@@ -14,7 +14,7 @@ Para ter acesso ao switch para ter informações ou fazer alterações é necess
 
 
 
-OBS: Para os comandos apresentados aqui, assumiremos que estamos emulando a topologia simples. Assim o único switch presente é o **s1** e também temos os hots **h1** e **h2**
+OBS: Para os comandos apresentados aqui, assumiremos que estamos emulando a topologia simples. Assim o único switch presente é o **s1** e também temos os hosts **h1** e **h2**
 
 ### Coletando informações do switch
 
@@ -31,7 +31,9 @@ OBS: Para os comandos apresentados aqui, assumiremos que estamos emulando a topo
 
 `ovs-ofctl dump-flows s1`
 
-### Adicionando e removendo entradahttps://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ping_entry.pngs no switch
+### Adicionando e removendo entradas no switch:
+
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ping_entry.png)
 
 * **Para adicionar uma entrada de fluxo de h1 para h2**
 
