@@ -79,7 +79,7 @@ ____________________________________________________________________
 
 ## Descrição do código fonte
 
-Embora o código fonte acima seja bastante intuitivo, faremos uma breve descrição de cada parte.
+Segue uma breve descrição de cada parte o código fonte simples acima de forma que voc~e possa alterá-lo visando a criação de novas topologias de forma bastante intuitiva.
 
 1. ### Importando recursos que serão utilizados
 
