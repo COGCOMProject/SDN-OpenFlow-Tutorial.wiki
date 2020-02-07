@@ -1,10 +1,19 @@
 # Topologia Simples
 
-Nesta seção construiremos a topologia simples que foi utilizada nos exemplos anteriores, ela contem toda a estrutura necessária para a compreensão de como uma topologia pode ser implementada.
+Nesta seção construiremos de maneira diferente a topologia simples que foi utilizada nos exemplos anteriores, ela contem toda a informação necessária para a compreensão de como uma topologia geral pode ser implementada.
 
-A API do Mininet usa por padrão a linguagem Python. Assim, todos os exemplos fornecidos neste tutorial será escrito em Python. Embora a linguagem Python seja simples de aprender e programar, é esperado que quem for utilizar o ambiente de emulação tenha uma compreensão minima de programação e POO.  
+A API do Mininet usa por padrão a linguagem Python. Assim, todos os exemplos fornecidos neste tutorial estão escritos em Python. A linguagem Python é simples de aprender e programar e é esperado que quem for utilizar o ambiente de emulação tenha também uma compreensão minima de programação e POO.  
 
 ## Criando a Topologia Simples
+
+Lance o XMing em background (necessário para o editor Geany utilizado adiante)
+
+
+Crie um novo terminal com o Putty.
+
+Instale o editor geany, caso ainda não o tenha instalado.
+
+* `sudo app-instal geany`.
 
 Para criar uma nova topologia.
 
