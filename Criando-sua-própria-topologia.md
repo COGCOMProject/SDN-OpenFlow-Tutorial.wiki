@@ -149,9 +149,7 @@ net.stop()
 Está linha garante que ao digitar o comando exit no Mininet, todas as instâncias de processos sejam finalizadas.
 
 
-Para encerrar a emulação MiniNet da topologia faça exit:
-
-Para criar uma nova topologia.
+Para **encerrar a emulação MiniNet** da topologia:
 
 * `exit`
 
