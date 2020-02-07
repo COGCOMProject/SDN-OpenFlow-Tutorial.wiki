@@ -6,9 +6,9 @@ Login: _mininet_
 
 Password: _mininet_
 
-Verifique e anote os endereços IP das interfaces para SSH (terminal Virtual) e outros usos.
-
 $ ifconfig --> lista endereços
+
+Verifique e anote os endereços IP das interfaces para SSH (terminal Virtual) e outros usos.
 
 $ sudo dhclient ---> define o IP  de todas as interfaces criadas na máquina virtual
 
