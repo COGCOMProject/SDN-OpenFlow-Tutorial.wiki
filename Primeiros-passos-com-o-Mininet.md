@@ -6,11 +6,12 @@ Login: _mininet_
 
 Password: _mininet_
 
-$ ifconfig --> lista endereços
+$ ifconfig --> lista endereços (eth0 e loopback)
 
-Verifique e anote os endereços IP das interfaces para SSH (terminal Virtual) e outros usos.
 
 $ sudo dhclient ---> define o IP  de todas as interfaces criadas na máquina virtual
+
+Verifique e anote os endereços IP das interfaces para SSH (terminal Virtual) e outros usos.
 
 Para maior comodidade, crie um novo console (SSH) com eth0 ou eth1 usando o Putty (instale o Putty se necessário).
 
