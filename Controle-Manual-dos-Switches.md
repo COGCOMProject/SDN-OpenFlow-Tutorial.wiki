@@ -2,7 +2,7 @@
 
 Faça uma nova conexão SSH, para que a emulação seja executada em uma das conexões e o gerenciamento do swtich seja realizado em outra.
 
-Todo processo de utilização do switch seja para coleta de informações ou para inserção de alguma regra de controle, será realizado através do comando **ovs-ofctl**.
+Todo processo de utilização do switch seja para coleta de informações ou para inserção de alguma regra de controle, será realizado através do comando **ovs-ofctl** (Open Virtual Switch - OpenFlow Control).
 
 Para ter acesso ao switch para ter informações ou fazer alterações é necessário estar como super usuário. Assim digite o comando `sudo su` antes de executar qualquer outro comando.
 
