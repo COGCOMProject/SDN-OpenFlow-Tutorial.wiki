@@ -72,6 +72,9 @@ Para executar a topologia no Mininet.
 
 * `sudo python simple_topo.py`
 
+
+Após este comando, a mesma topologia simples da página anterior foi criada. Verifique.
+
 ____________________________________________________________________
 
 ## Descrição do código fonte
