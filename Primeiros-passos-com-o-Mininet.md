@@ -132,9 +132,9 @@ O comando **mn -C**, limpa as informações de processos da emulação anterior.
 
 Exit MiniNet and execute the cleanup:
 
-* exit
+* `exit`: exits MiniNet
 
-* sudo mn -c
+* `sudo mn -C`: MiniNet cleanup
 
 
 ___________________________________________________________
