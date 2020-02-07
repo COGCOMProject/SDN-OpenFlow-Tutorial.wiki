@@ -129,6 +129,14 @@ Em seguida conecte ao servidor através do comendo `iperf -c 10.0.0.1`
 
 
 O comando **mn -C**, limpa as informações de processos da emulação anterior. Muitas vezes ao sair do CLI do Mininet com o comando **exit**, alguns processos ficam ativos, o que impede executar uma nova emulação. Caso isto ocorra, basta executar o comando mencionado.
+
+Exit MiniNet and execute the cleanup:
+
+* exit
+
+* sudo mn -c
+
+
 ___________________________________________________________
 ## Executando outras topologias
 
