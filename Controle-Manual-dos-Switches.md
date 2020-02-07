@@ -107,9 +107,9 @@ ________________________________________________________________________________
 
 1. Execute a topologia linear e adicione regras de comunicação entre **h1** e **h3** e também entre **h2** e **h5**
 
-Observe que em cada switch do caminho é necessário adicionar uma entrada referente a regra.
+Observe que para cada switch do caminho é necessário adicionar uma entrada referente a regra.
 
-2. Execute a topologia em arvore e adicione gregas de comunicação entre **h1** e **h16**  
+2. Execute a topologia em arvore e adicione regras de comunicação entre **h1** e **h16**  
 
 ______________________________________________________________________________________
 
