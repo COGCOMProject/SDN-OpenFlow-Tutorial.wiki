@@ -65,9 +65,10 @@ Existe um grande número de controladores, porém, utilizaremos o **POX**, já q
 
 ```pyhon
 packet = event.parsed
-packet.src # MAC address de origem
-packet.dst # MAC address de destino
-
+# MAC address de origem
+packet.src 
+# MAC address de destino
+packet.dst 
 ```
 
 
