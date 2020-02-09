@@ -36,6 +36,16 @@ Existe um grande número de controladores, porém, utilizaremos o **POX**, já q
 
 `match.dl_dst`
 
+**Actions**
+
+* Ação com saída na porta 2 do switch
+
+`actions.append(of.ofp_action_output(port = 2))`
+
+* HUB
+
+`actions.append(of.ofp_action_output(port = of.OFPP_ALL))`
+
 
 
 
