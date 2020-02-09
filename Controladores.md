@@ -47,6 +47,31 @@ Existe um grande número de controladores, porém, utilizaremos o **POX**, já q
 `actions.append(of.ofp_action_output(port = of.OFPP_ALL))`
 
 
+**Enviando mensagem OpenFlow**
+
+`connection.send(msg)`
+
+**Tratamento de Eventos**
+
+* Endereço do switch
+
+`event.connection`
+
+* Porta do switch que gerou o evento
+
+`event.port`
+
+* Parse de Eventos
+
+```pyhon
+packet = event.parsed
+packet.src # MAC address de origem
+packet.dst # MAC address de destino
+
+```
+
+
+
 
 
  
