@@ -14,7 +14,7 @@ A comunicação entre controlador e dispositivos de rede ocorrem por meio de men
 
 Existe um grande número de controladores, porém, utilizaremos o **POX**, já que ele utiliza a linguagem Python e vem instalado no Mininet por padrão.
 
-### 1. API do POX
+### API do POX
 
 * Criando uma mensagem entre o controlador e o switch
 
@@ -25,6 +25,14 @@ Existe um grande número de controladores, porém, utilizaremos o **POX**, já q
 * Match por porta de entrada
 
 `match.in_port`
+
+* Match MAC de origem
+
+`match.dl_src`
+
+* Match MAC de destino
+
+`match.dl_dst`
 
 
 
