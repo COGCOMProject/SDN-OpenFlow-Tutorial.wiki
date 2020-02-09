@@ -6,11 +6,26 @@ Embora seja possível gerenciar manualmente todos os swithes OpenFlow, essa não
 
 ## Controlador OpenFlow
 
-Um controlador OpenFlow é o mecanismo inteligente logicamente centralizado, utilizado para configurar dispositivos de rede (roteadores, switches, etc.) com o objetivo de determinar o melhor caminho para o trafego de uma aplicação. 
+Um controlador OpenFlow é o mecanismo inteligente logicamente centralizado, utilizado para configurar dispositivos de rede (roteadores, switches, etc.) através de um canal seguro, com o objetivo de atualizar a tabela de fluxo para determinar toda a lógica de trafego de uma aplicação.
+
+A comunicação entre controlador e dispositivos de rede ocorrem por meio de mensagens **OF (OpenFlow)**, que são tratadas como eventos.
 
 ## POX Controller
 
 Existe um grande número de controladores, porém, utilizaremos o **POX**, já que ele utiliza a linguagem Python e vem instalado no Mininet por padrão.
+
+### 1. API do POX
+
+* Criando uma mensagem entre o controlador e o switch
+
+`msg = of.ofp_flow_mod()`
+
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/pox%20message.png)
+
+* Match por porta de entrada
+
+`match.in_port`
+
 
 
 
