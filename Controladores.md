@@ -182,7 +182,10 @@ def _handle_PacketIn (event):
 	msg.connection = event.connection
 	msg.match.in_port = event.port
 	msg.hard_timeout = 30
-	msg.match.dl_src = packet.src
+	msg.match.dl_src = packet.______________________________________________________________________________________
+
+[Página anterior](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Criando-sua-pr%C3%B3pria-topologia) - [Página inicial](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/HOME---Portuguese) - [Próxima pagina](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Controladores)
+src
 	msg.match.dl_dst = packet.dst
 	msg.actions.append(of.ofp_action_output(port = of.OFPP_ALL))
 	event.connection.send(msg)
@@ -296,3 +299,6 @@ Teste a conexão entre os hosts **h2** e **h4**
 Teste também a conexão com os outros hosts
 
 
+______________________________________________________________________________________
+
+[Página anterior](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Controle-Manual-dos-Switches) - [Página inicial](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/HOME---Portuguese) - [Próxima pagina](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Controladores)
