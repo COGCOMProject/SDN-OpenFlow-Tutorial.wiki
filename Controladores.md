@@ -124,7 +124,7 @@ def _handle_PacketIn (event):
 def launch ():
 	print ""
 	print "------------------------------------------"
-	print "|        SDN / Openflows Tutorial        |"
+	print "|         SDN / Openflow Tutorial        |"
 	print "------------------------------------------"
 	print ""
 	core.openflow.addListenerByName("PacketIn", _handle_PacketIn)
@@ -182,13 +182,21 @@ def _handle_PacketIn (event):
 def launch ():
 	print ""
 	print "------------------------------------------"
-	print "|        SDN / Openflows Tutorial        |"
+	print "|        SDN / Openflow Tutorial         |"
 	print "------------------------------------------"
 	print ""
 	core.openflow.addListenerByName("PacketIn", _handle_PacketIn)
 ```
 
- 
+Para executar o controlador faça o mesmo processo anterior, navegue até o diretório rais do pox e execute.
+
+`sudo ./pox.py second_controller`
+
+Eu outra conexão SSH carregue a emulação do Mininet
+
+`sudo mn --topo=single,4 --controller=remote`
+
+
 
  
 
