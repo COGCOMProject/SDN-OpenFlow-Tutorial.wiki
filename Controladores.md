@@ -73,6 +73,8 @@ packet.dst
 
 ## Criando seu próprio controlador
 
+Faça uma nova conexão SSH no Mininet para a utilização do controlador.
+
 O código do controlador deve ser colocado no diretório **/pox/ext** o caminho absoluto é **/home/mininet/pox/ext**.
 
 Vamos acessar o diretório informado acima para criar nosso primeiro controlador.
@@ -125,7 +127,15 @@ def launch ():
 ```
 
 
+Para executar o exemplo acima, retorne para o diretório raiz do pox e execute o somando
 
+`sudo ./pox.py first_controller`
+
+Execute a topologia em uma outra conexão SSH através do comando
+
+`sudo mn --topo=single,4 --controller=remote`
+
+O exemplo acima descartará qualquer fluxo entrante, e como não adicionamos nenhum timeout, a regra ficará eternamente na tabela de fluxo.
  
 
  
