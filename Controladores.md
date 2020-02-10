@@ -70,6 +70,7 @@ packet.src
 # MAC address de destino
 packet.dst 
 ```
+________________________________________________________________________________________
 
 ## Criando seu próprio controlador
 
@@ -80,6 +81,7 @@ O código do controlador deve ser colocado no diretório **/pox/ext** o caminho 
 Vamos acessar o diretório informado acima para criar nosso primeiro controlador.
 
 `cd pox/ext`
+### Primeiro controlador (descartando fluxos)
 
 Crie o arquivo do controlador
 
@@ -93,7 +95,7 @@ Abra o arquivo com o geany
 
 Insira o código abaixo.
 
-### Primeiro controlador (descartando fluxos)
+
 
 ```python
 
@@ -140,7 +142,7 @@ Execute a topologia em uma outra conexão SSH através do comando
 
 O exemplo acima descartará qualquer fluxo entrante.
 
-### Segundo controlador (hub)
+### Segundo controlador (Transmitindo todos os fluxos HUB)
 
  Vamos criar novamente um novo controlador na pasta **pox/ext**
 
