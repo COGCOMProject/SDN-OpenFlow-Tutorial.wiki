@@ -136,9 +136,19 @@ Para executar o exemplo acima, retorne para o diretório raiz do pox e execute o
 
 `sudo ./pox.py first_controller`
 
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/Start_controller.png)
+
 Execute a topologia em uma outra conexão SSH através do comando
 
 `sudo mn --topo=single,4 --controller=remote`
+
+Execute o comando abaixo no ambiente de emulação
+
+`h2 ping -c 3 h3`
+
+O controlador descartará os pacotes
+
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/controller_drop.png)
 
 O exemplo acima descartará qualquer fluxo entrante.
 
@@ -197,8 +207,7 @@ Eu outra conexão SSH carregue a emulação do Mininet
 `sudo mn --topo=single,4 --controller=remote`
 
 
-
- 
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/controller_hub.png)
 
 
 
