@@ -47,4 +47,4 @@ Caso a instalação tenha ocorrido sem nenhum erro, a tela abaixo será apresent
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/mininet.png)
 
 ______________________________________________________________________________
-[Página inicial](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki) - [Próxima página](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Primeiros-passos-com-o-Mininet)
+[Página inicial](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/HOME---Portuguese) - [Próxima página](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Primeiros-passos-com-o-Mininet)
