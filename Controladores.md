@@ -81,17 +81,17 @@ O código do controlador deve ser colocado no diretório **/pox/ext** o caminho 
 Vamos acessar o diretório informado acima para criar nosso primeiro controlador.
 
 `cd pox/ext`
-### Primeiro controlador (descartando fluxos)
+### Exemplo 1 (descartando fluxos)
 
 Crie o arquivo do controlador
 
-`sudo touch first_controller.py`
+`sudo touch controller1.py`
 
 Este diretório requer permissão de super usuário para realizar qualquer ação.
 
 Abra o arquivo com o geany
 
-`sudo geany first_controller.py`
+`sudo geany controller1.py`
 
 Insira o código abaixo.
 
@@ -134,7 +134,7 @@ def launch ():
 
 Para executar o exemplo acima, retorne para o diretório raiz do pox e execute o somando
 
-`sudo ./pox.py first_controller`
+`sudo ./pox.py controller1`
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/Start_controller.png)
 
@@ -152,15 +152,15 @@ O controlador descartará os pacotes
 
 O exemplo acima descartará qualquer fluxo entrante.
 
-### Segundo controlador (Transmitindo todos os fluxos HUB)
+### Exemplo 2 (Transmitindo todos os fluxos HUB)
 
- Vamos criar novamente um novo controlador na pasta **pox/ext**
+Vamos criar novamente um novo controlador na pasta **pox/ext**
 
-`sudo touch second_controller.py`
+`sudo touch controller2.py`
 
 Abra o arquivo com o geany
 
-`sudo geany second_controller.py`
+`sudo geany controller2.py`
 
 Insira o código abaixo
 
@@ -200,7 +200,7 @@ def launch ():
 
 Para executar o controlador faça o mesmo processo anterior, navegue até o diretório rais do pox e execute.
 
-`sudo ./pox.py second_controller`
+`sudo ./pox.py controller2`
 
 Eu outra conexão SSH carregue a emulação do Mininet
 
@@ -214,8 +214,85 @@ Este controlador encaminhará qualquer fluxo
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/controller_hub.png)
 
+### Exemplo 3 (Enviando fluxos apenas de portas selecionadas)
+
+Vamos criar novamente um novo controlador na pasta **pox/ext**
+
+`sudo touch controller3.py`
+
+Abra o arquivo com o geany
+
+`sudo geany controller3.py`
+
+Insira o código abaixo
+
+```python
+
+from pox.core import core
+import pox.openflow.libopenflow_01 as of
+
+from pox.lib.util import dpidToStr
+log = core.getLogger()
 
 
 
+def _handle_PacketIn (event):
+	packet = event.parsed
+	
+	if event.port == 2:
+		msg = of.ofp_flow_mod()
+		msg.connection = event.connection
+		msg.match.in_port = event.port
+		msg.hard_timeout = 30
+		msg.match.dl_src = packet.src
+		msg.match.dl_dst = packet.dst
+		msg.actions.append(of.ofp_action_output(port = 4))
+		event.connection.send(msg)
+		print "Sending massage in port = ", event.port
+	elif event.port == 4:
+		msg = of.ofp_flow_mod()
+		msg.connection = event.connection
+		msg.match.in_port = event.port
+		msg.hard_timeout = 30
+		msg.match.dl_src = packet.src
+		msg.match.dl_dst = packet.dst
+		msg.actions.append(of.ofp_action_output(port = 2))
+		event.connection.send(msg)	
+		print "Sending massage in port = ", event.port
+	else:
+		msg = of.ofp_flow_mod()
+		msg.connection = event.connection
+		msg.match.in_port = event.port
+		msg.hard_timeout = 15
+		msg.match.dl_src = packet.src
+		msg.match.dl_dst = packet.dst
+		event.connection.send(msg)	
+		print "Dropping massage in port = ", event.port	
+	
+	
+
+def launch ():
+	print ""
+	print "------------------------------------------"
+	print "|        SDN / Openflows Tutorial        |"
+	print "------------------------------------------"
+	print ""
+	core.openflow.addListenerByName("PacketIn", _handle_PacketIn)
+```
+
+
+Para executar o controlador faça o mesmo processo anterior, navegue até o diretório rais do pox e execute.
+
+`sudo ./pox.py controller3`
+
+Eu outra conexão SSH carregue a emulação do Mininet
+
+`sudo mn --topo=single,4 --controller=remote`
+
+Teste a conexão entre os hosts **h2** e **h4**
+
+`h2 ping -c 3 h4`
+
+Teste também a conexão com os outros hosts
 
 
