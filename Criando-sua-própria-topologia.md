@@ -163,4 +163,4 @@ No final da ultima seção, nós mostramos como executar através do comando **m
 
 _______________________________________________________________________________________________
 
-[Página anterior](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Primeiros-passos-com-o-Mininet) - [Página inicial](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki) - [Próxima pagina](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Controle-Manual-dos-Switches)
+[Página anterior](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Primeiros-passos-com-o-Mininet) - [Página inicial](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/HOME---Portuguese) - [Próxima pagina](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Controle-Manual-dos-Switches)
