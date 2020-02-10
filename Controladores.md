@@ -206,6 +206,11 @@ Eu outra conexão SSH carregue a emulação do Mininet
 
 `sudo mn --topo=single,4 --controller=remote`
 
+Teste a conexão entre os hosts **h2** e **h3**
+
+`h2 ping -c 3 h3`
+
+Este controlador encaminhará qualquer fluxo
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/controller_hub.png)
 
