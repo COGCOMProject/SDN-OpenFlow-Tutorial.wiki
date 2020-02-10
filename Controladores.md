@@ -110,6 +110,7 @@ def _handle_PacketIn (event):
 	msg.connection = event.connection
 	print "switch's address = ", event.connection
 	msg.match.in_port = event.port
+        msg.hard_timout = 15
 	msg.match.dl_src = packet.src
 	msg.match.dl_dst = packet.dst
 	event.connection.send(msg)
@@ -135,7 +136,7 @@ Execute a topologia em uma outra conexão SSH através do comando
 
 `sudo mn --topo=single,4 --controller=remote`
 
-O exemplo acima descartará qualquer fluxo entrante, e como não adicionamos nenhum timeout, a regra ficará eternamente na tabela de fluxo.
+O exemplo acima descartará qualquer fluxo entrante.
  
 
  
