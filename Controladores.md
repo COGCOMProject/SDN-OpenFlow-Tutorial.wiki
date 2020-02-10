@@ -93,6 +93,8 @@ Abra o arquivo com o geany
 
 Insira o código abaixo.
 
+### Primeiro controlador (descartando fluxos)
+
 ```python
 
 from pox.core import core
@@ -137,6 +139,53 @@ Execute a topologia em uma outra conexão SSH através do comando
 `sudo mn --topo=single,4 --controller=remote`
 
 O exemplo acima descartará qualquer fluxo entrante.
+
+### Segundo controlador (hub)
+
+ Vamos criar novamente um novo controlador na pasta **pox/ext**
+
+`sudo touch second_controller.py`
+
+Abra o arquivo com o geany
+
+`sudo geany second_controller.py`
+
+Insira o código abaixo
+
+```python
+
+from pox.core import core
+import pox.openflow.libopenflow_01 as of
+
+from pox.lib.util import dpidToStr
+log = core.getLogger()
+
+
+
+def _handle_PacketIn (event):
+	packet = event.parsed
+	
+	
+	msg = of.ofp_flow_mod()
+	msg.connection = event.connection
+	msg.match.in_port = event.port
+	msg.hard_timeout = 15
+	msg.match.dl_src = packet.src
+	msg.match.dl_dst = packet.dst
+	msg.actions.append(of.ofp_action_output(port = of.OFPP_ALL))
+	event.connection.send(msg)
+	
+	print "Sending massage in port = ", event.port
+
+def launch ():
+	print ""
+	print "------------------------------------------"
+	print "|        SDN / Openflows Tutorial        |"
+	print "------------------------------------------"
+	print ""
+	core.openflow.addListenerByName("PacketIn", _handle_PacketIn)
+```
+
  
 
  
