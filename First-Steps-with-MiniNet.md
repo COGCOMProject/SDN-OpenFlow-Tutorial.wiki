@@ -1,21 +1,21 @@
-### Para usuários Windows:
+### For Windows users:
 
-Inicie a máquina virtual (start).
+Start to virtual machine.
 
 Login: _mininet_
 
 Password: _mininet_
 
-$ ifconfig --> lista endereços (eth0 e loopback)
+$ ifconfig  --> address list (eth0 and  loopback)
 
 
-$ sudo dhclient ---> define o IP  de todas as interfaces criadas na máquina virtual
+$ sudo  dhclient  ---> sets the IP of all interfaces created on the virtual machine
 
-Verifique e anote os endereços IP das interfaces para SSH (terminal Virtual) e outros usos.
+Check and write down the IP addresses of interfaces for SSH (Virtual Terminal) and other uses.
 
-Para maior comodidade, crie um novo console (SSH) com eth0 ou eth1 usando o Putty (instale o Putty se necessário).
+For convenience, create a new console (SSH) with eth0 or eth1 using  Putty  (install  Putty  if necessary).
 
-**Parâmetros de configuração do Putty**:
+**Puttyconfiguration parameters**:
 
 Host name (or IP Address): IP do eth0 ou eth1
 
@@ -23,112 +23,112 @@ Option: SSH/X11 - Enable X11 forwarding
 
 login/ password: mininet
 
-Vá para seção **Iniciando o ambiente de emulação do Mininet**, inicie o programa, teste seus diversos comandos e crie algumas topologias.
+Go to section **Starting the Mininetemulationenvironment**, start the program, test your various commands, and create some topologies.
 
 
-**Instalação do Wireshark (visualização do tráfego e comandos OpenFlow)**
+**Wireshark installation (traffic viewing and  OpenFlowcommands)**
 
-Instale o Xming. Execute o Xming que ficara rodando em background.
+Install Xming. Run the  Xming  that will be running in the background.
 
 
-Abra uma nova console (SSH) para executar o Wireshark.
+Open a new console (SSH) to run Wireshark.
 
-Execute o Wireshark. 
+Execute o Wireshark.
 
-### Para usuários Linux:
+### For Linux users:
 
-Para uma maior flexibilidade na utilização do Mininet, nós recomendamos acessar o ambiente através de uma conexão SSH.
+For greater flexibility in using Mininet,we recommend accessing the environment via an SSH connection.
 
-`ssh -Y login@ip-maquina-virtual`
+'ssh -And login@ip-virtual machine'
 
-O parâmetro -Y permite abrir recursos gráficos disponíveis na maquina virtual, como por exemplo o Wireshark.
+The -Y parameter allows you to open graphics resources available on the virtual machine, such as  Wireshark.
 ________________________________________________________________________________________
-## Iniciando o ambiente de emulação do Mininet
+## Starting the Mininet Emulation Environment
 
-Por padrão o Mininet carrega uma topologia simples com um switch OpenFlow conectado ao controlador e dois hosts, conforme é apresentado na figura abaixo.
+By default, Mininet  loads a simple topology with an  OpenFlow switch connected to the controller and two hosts, as shown in the figure below.
 
-![teste](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/simple_topo2.png)  
+! [test](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/images/simple_topo2.png)
 
-É possível carregar outras topologias passando parâmetros no momento da execução da emulação, porém, possivelmente você terá que construir uma topologia que melhor se encaixe ao seu experimento. Na seção [Criando sua própria topologia](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Criando-sua-pr%C3%B3pria-topologia), você aprenderá isso. 
+You can load other topologies by passing parameters at the time of emulation execution, however, you may have to build a topology that best fits your experiment. In the [Creating your own topology] section(https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Criando-sua-pr%C3%B3pria-topologia), you will learn this.
 _________________________________________________________________________________________
-### Tornando-se familiar com o Mininet
+### Becoming familiar with Mininet
 
-Existem várias maneiras de executar o Mininet, nesta seção usaremos o comando **mn**. Na próxima seção, executaremos a partir do código fonte.
+There are several ways to run Mininet,in this section we will use the **mn** command. In the next section, we will run from the source code.
 
-Como o comando **mn** faz alterações no Kernel do Linux, sempre que ele for executado, será necessário executar como super usuário (root). 
+Because the**mn**commandmakes changes to the Linux Kernel whenever it runs, you will need to run as a super user (root).
 
-Para iniciar a emulação digite: `sudo mn`
+To start emulation type: 'sudo  mn'
 
-![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/mininet.png)
+! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/mininet.png)
 
-Os componentes da topologia simples apresentada na figura acima serão inicializados e ficará disponível uma interface de linha de comandos.
+The components of the simple topology presented in the figure above will be initialized and a command line interface will be available.
 
-Digite o comando `help`, para visualizar a lista de comandos disponíveis.
+Enter the 'help' command to view the list of available commands.
 
-![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/help.png) 
+! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/help.png) 
 
-A maioria dos comandos listados com o help serão utilizados para depuração da topologia ou testar a conectividade entre os nós.
+Most commands listed with the help will be used to debug the topology or test connectivity between nodes.
 
-Abaixo segue a lista principal dos comandos utilizados:
+Below is the main list of commands used:
 
-* `nodes`: Informa todos os nós pertencentes a topologia.
-
-
-![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/nodes.png)
-
-* `ports`: Exibe a relação das portas dos switches com as interfaces de rede.
-* `links`: Exibe a conectividade entre os nós através das interfaces de rede.
-* `pingall`: Testa a conectividade entre todos os nós.
-* `switch`: Este comando permite ligar ou desligar um switch especifico.
-* `net` : Comando muito parecido com o links, porém, mais detalhado.
-* `exit`: O comando exit sai da emulação.
+* 'nodes': Informs all nodes belonging to topology.
 
 
+! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/nodes.png)
 
-![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/net.png)
-
-* `dump`: Apresenta informações detalhadas de quais processos estão executando cada nó.
-
-![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/dump.png)
-
-
-Para executar comandos específicos para um dos hosts, informando o nome do host seguido do comando a ser executado. Por exemplo:
-
-* `h1 ifconfig`: Permite verificar o IP do host h1.
-
-![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/if%20config.png)
-
-* `h1 ping h2`: O host h1 realiza um ping para h2.
-
-![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ping.png)
-
-O comando **xterm** é utilizado para abrir um terminal individual para cada host.
-
-* `xterm h1 h2`: Abre um terminal para o host h1 e outro para o host h2.
-
-Com terminais individuais, você terá maquinas individuais para fazer o que quiser. Assim, é possível colocar uma maquina com servidor web e abrir um browser com a outra para acessar, é possível compilar seus próprios sockets cliente e servidor para geração de trafego, é possível também usar a ferramenta **iperf** que já vem disponível para gerar trafego.
-
-Abaixo segue o exemplo da utilização individual dos terminais de h1 e h2:
-
-* Verificando o endereço de IP com o comando `if config`
-
-![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/xterm_ifconfig.png)
-
-* Testando a conectividade através do `ping`
-
-![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/xterm_ping.png)
-
-* Testando o conectividade com o gerador de trafego **iperf**
-
-Primeiramente será necessário colocar h1 como servidor através do comando `iper -s`.
-Em seguida conecte ao servidor através do comendo `iperf -c 10.0.0.1`
-
-![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/iperf.png)
+* 'ports': Displays the interface of switches ports with network interfaces.
+* Links: Displays connectivity between nodes through network interfaces.
+* 'pingall':Tests connectivity between all nodes.
+* 'switch': This command allows you to turn a specificswitch on oroff.
+*'net' :  Command much like the links, however, more detailed.
+* 'exit': The  exit command comes out of the emulation. 
 
 
 
+! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/net.png)
 
-O comando **mn -C**, limpa as informações de processos da emulação anterior. Muitas vezes ao sair do CLI do Mininet com o comando **exit**, alguns processos ficam ativos, o que impede executar uma nova emulação. Caso isto ocorra, basta executar o comando mencionado.
+* 'dump': Presents detailed information about which processes are running each node. 
+
+! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/dump.png)
+
+
+To execute specific commands for one of the hosts, informing the host name followed by the command to run. For example:
+
+* 'h1 ifconfig':Allows to verify or IP do host h1.
+
+! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/if%20config.png)
+
+* 'h1 ping  h2': The host h1 makes a  ping  for h2.
+
+! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ping.png)
+
+The **xterm** commandis used to open an individual terminal for each host.
+
+* 'xterm  h1 h2': Opens one terminal for the host h1 and another to the host h2.
+
+With individual terminals, you'll have individual machines  to do whatever you want. Thus, you can place a  machine with web server and open a browser with the other to access,  you can compile your own client and server sockets for traffic generation, you can also use the **iperf**toolthat already comes available to generate traffic.
+
+Below is the example of individual use of h1 and h2 terminals:
+
+* Checking the IP address with the'if  config' command
+
+! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/xterm_ifconfig.png)
+
+* Testing connectivity through'ping'
+
+! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/xterm_ping.png)
+
+* Testing connectivity with the **iperf** traffic generator**
+
+First you will need to place h1 as a server through the'iper-s'  command.
+Then connect to the server by eating'iperf  -c 10.0.0.1'
+
+! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/iperf.png)
+
+
+
+
+The **mn  -C**command cleans the process information from the previous emulation. Often when you exit the  Mininet CLI with the **exit **command,some processes become active, which prevents you from performing a new emulation. If this occurs, simply run the mentioned command.
 
 Exit MiniNet and execute the cleanup:
 
@@ -138,27 +138,27 @@ Exit MiniNet and execute the cleanup:
 
 
 ___________________________________________________________
-## Executando outras topologias
+## Performing other topologies
 
-* **Topologia simples com 4 hosts**
+* **Simple topology with 4 hosts**
 
 `sudo mn --topo=single,4`
 
-![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/simple_topo4.png)
+! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/simple_topo4.png)
 
-* **Topologia linear**
+* **Linear topology**
 
 `sudo mn --topo=linear,5`
 
-![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/linear.png)
+! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/linear.png)
 
-* **Topologia em arvore**
+* **Tree topology**
 
 `sudo mn --topo=tree,4`
 
-![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/arvore.png)
+! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/arvore.png)
 
 
 _________________________________________________________________________________________________________________
 
-[Página anterior](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Download-e-Instala%C3%A7%C3%A3o-do-Mininet) - [Página inicial](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki) - [Próxima pagina](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Criando-sua-pr%C3%B3pria-topologia)
+[Previous page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Download-e-Instala%C3%A7%C3%A3o-do-Mininet) - [Home](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki) - [Next page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Creating-your-pr%C3%B3pria-topology)
