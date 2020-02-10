@@ -73,6 +73,23 @@ packet.dst
 
 ## Criando seu próprio controlador
 
+O código do controlador deve ser colocado no diretório **/pox/ext** o caminho absoluto é **/home/mininet/pox/ext**.
+
+Vamos acessar o diretório informado acima para criar nosso primeiro controlador.
+
+`cd pox/ext`
+
+Crie o arquivo do controlador
+
+`sudo touch first_controller.py`
+
+Este diretório requer permissão de super usuário para realizar qualquer ação.
+
+Abra o arquivo com o geany
+
+`sudo geany first_controller.py`
+
+Insira o código abaixo.
 
 ```python
 
