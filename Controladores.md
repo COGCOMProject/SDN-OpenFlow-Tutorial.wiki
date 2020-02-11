@@ -84,17 +84,15 @@ Vamos acessar o diretório informado acima para criar nosso primeiro controlador
 ### Exemplo 1 (descartando fluxos)
 
 Crie o arquivo do controlador
+Este diretório requer permissão de super usuário para realizar qualquer ação.
 
 `sudo touch controller1.py`
-
-Este diretório requer permissão de super usuário para realizar qualquer ação.
 
 Abra o arquivo com o geany
 
 `sudo geany controller1.py`
 
 Insira o código abaixo.
-
 
 
 ```python
@@ -104,8 +102,6 @@ import pox.openflow.libopenflow_01 as of
 
 from pox.lib.util import dpidToStr
 log = core.getLogger()
-
-
 
 def _handle_PacketIn (event):
 	packet = event.parsed
@@ -120,7 +116,6 @@ def _handle_PacketIn (event):
 	event.connection.send(msg)
 	
 	print "Dropping massage in port = ", event.port
-
 def launch ():
 	print ""
 	print "------------------------------------------"
@@ -172,11 +167,8 @@ import pox.openflow.libopenflow_01 as of
 from pox.lib.util import dpidToStr
 log = core.getLogger()
 
-
-
 def _handle_PacketIn (event):
 	packet = event.parsed
-	
 	
 	msg = of.ofp_flow_mod()
 	msg.connection = event.connection
@@ -188,7 +180,6 @@ def _handle_PacketIn (event):
 	event.connection.send(msg)
 	
 	print "Sending massage in port = ", event.port
-
 def launch ():
 	print ""
 	print "------------------------------------------"
@@ -234,8 +225,6 @@ import pox.openflow.libopenflow_01 as of
 from pox.lib.util import dpidToStr
 log = core.getLogger()
 
-
-
 def _handle_PacketIn (event):
 	packet = event.parsed
 	
@@ -269,8 +258,6 @@ def _handle_PacketIn (event):
 		event.connection.send(msg)	
 		print "Dropping massage in port = ", event.port	
 	
-	
-
 def launch ():
 	print ""
 	print "------------------------------------------"
