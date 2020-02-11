@@ -47,7 +47,7 @@ ________________________________________________________________________________
 
 By default, Mininet  loads a simple topology with an  OpenFlow switch connected to the controller and two hosts, as shown in the figure below.
 
-! [test](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/images/simple_topo2.png)
+![test](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/images/simple_topo2.png)
 
 You can load other topologies by passing parameters at the time of emulation execution, however, you may have to build a topology that best fits your experiment. In the [Creating your own topology] section(https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Criando-sua-pr%C3%B3pria-topologia), you will learn this.
 _________________________________________________________________________________________
@@ -59,13 +59,13 @@ Because the**mn**commandmakes changes to the Linux Kernel whenever it runs, you 
 
 To start emulation type: 'sudo  mn'
 
-! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/mininet.png)
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/mininet.png)
 
 The components of the simple topology presented in the figure above will be initialized and a command line interface will be available.
 
 Enter the 'help' command to view the list of available commands.
 
-! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/help.png) 
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/help.png) 
 
 Most commands listed with the help will be used to debug the topology or test connectivity between nodes.
 
@@ -74,7 +74,7 @@ Below is the main list of commands used:
 * 'nodes': Informs all nodes belonging to topology.
 
 
-! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/nodes.png)
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/nodes.png)
 
 * 'ports': Displays the interface of switches ports with network interfaces.
 * Links: Displays connectivity between nodes through network interfaces.
@@ -85,22 +85,22 @@ Below is the main list of commands used:
 
 
 
-! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/net.png)
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/net.png)
 
 * 'dump': Presents detailed information about which processes are running each node. 
 
-! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/dump.png)
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/dump.png)
 
 
 To execute specific commands for one of the hosts, informing the host name followed by the command to run. For example:
 
 * 'h1 ifconfig':Allows to verify or IP do host h1.
 
-! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/if%20config.png)
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/if%20config.png)
 
 * 'h1 ping  h2': The host h1 makes a  ping  for h2.
 
-! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ping.png)
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ping.png)
 
 The **xterm** commandis used to open an individual terminal for each host.
 
@@ -112,18 +112,18 @@ Below is the example of individual use of h1 and h2 terminals:
 
 * Checking the IP address with the'if  config' command
 
-! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/xterm_ifconfig.png)
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/xterm_ifconfig.png)
 
 * Testing connectivity through'ping'
 
-! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/xterm_ping.png)
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/xterm_ping.png)
 
 * Testing connectivity with the **iperf** traffic generator**
 
 First you will need to place h1 as a server through the'iper-s'  command.
 Then connect to the server by eating'iperf  -c 10.0.0.1'
 
-! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/iperf.png)
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/iperf.png)
 
 
 
@@ -144,19 +144,19 @@ ___________________________________________________________
 
 `sudo mn --topo=single,4`
 
-! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/simple_topo4.png)
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/simple_topo4.png)
 
 * **Linear topology**
 
 `sudo mn --topo=linear,5`
 
-! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/linear.png)
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/linear.png)
 
 * **Tree topology**
 
 `sudo mn --topo=tree,4`
 
-! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/arvore.png)
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/arvore.png)
 
 
 _________________________________________________________________________________________________________________
