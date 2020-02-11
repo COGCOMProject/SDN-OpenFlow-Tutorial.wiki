@@ -14,7 +14,7 @@ We try to reduce as much as possible the level of complexity of this tutorial, h
 To perform this tutorial safely the following knowledge is expected:
 
 * Basic knowledge of Linux and command line.
-* Basic knowledge of programming and POO.
+* Basic knowledge of programming and OOP (Object Oriented Programming).
 * Knowledge of Computer Networks.
 
 _______________________________________________________________________________
