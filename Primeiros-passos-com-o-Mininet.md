@@ -121,7 +121,7 @@ Abaixo segue o exemplo da utilização individual dos terminais de h1 e h2:
 * Testando o conectividade com o gerador de trafego **iperf**
 
 Primeiramente será necessário colocar h1 como servidor através do comando `iper -s`.
-Em seguida conecte ao servidor através do comendo `iperf -c 10.0.0.1`
+Em seguida conecte ao servidor através do comando `iperf -c 10.0.0.1`
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/iperf.png)
 
