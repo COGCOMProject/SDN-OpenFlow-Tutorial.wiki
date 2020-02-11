@@ -23,7 +23,7 @@ Option: SSH/X11 - Enable X11 forwarding
 
 login/ password: mininet
 
-Go to section **Starting the Mininetemulationenvironment**, start the program, test your various commands, and create some topologies.
+Go to section **Starting the Mininet emulationenvironment**, start the program, test your various commands, and create some topologies.
 
 
 **Wireshark installation (traffic viewing and  OpenFlowcommands)**
@@ -130,11 +130,11 @@ Then connect to the server by eating'iperf  -c 10.0.0.1'
 
 The **mn  -C**command cleans the process information from the previous emulation. Often when you exit the  Mininet CLI with the **exit **command,some processes become active, which prevents you from performing a new emulation. If this occurs, simply run the mentioned command.
 
-Exit MiniNet and execute the cleanup:
+Exit Mininet and execute the cleanup:
 
-* `exit`: exits MiniNet
+* `exit`: exits Mininet
 
-* `sudo mn -C`: MiniNet cleanup
+* `sudo mn -C`: Mininet cleanup
 
 
 ___________________________________________________________
