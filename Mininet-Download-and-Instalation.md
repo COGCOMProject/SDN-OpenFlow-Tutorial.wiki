@@ -44,10 +44,11 @@ Assuming you have already installed a Linux virtual machine, follow the procedur
 '$sudo mn'
 
 If the installation occurred without any errors, the screen below will appear.
-! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/mininet.png)
+
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/mininet.png)
 
 ______________________________________________________________________________
-[Home] (https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki) - [Next page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Passos-passos-com-o-Mininet)
+[Home] (https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/HOME---English) - [Next page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/First-Steps-with-MiniNet)
 
 
  
