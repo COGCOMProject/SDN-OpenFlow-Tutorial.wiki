@@ -62,9 +62,9 @@ You can load other topologies by passing parameters at the time of emulation exe
 _________________________________________________________________________________________
 ### Becoming familiar with Mininet
 
-There are several ways to run Mininet,in this section we will use the **mn** command. In the next section, we will run from the source code.
+There are several ways to run Mininet, in this section we will use the **mn** command. In the next section, we will run from the source code.
 
-Because the**mn**commandmakes changes to the Linux Kernel whenever it runs, you will need to run as a super user (root).
+Because the **mn** command makes changes to the Linux Kernel whenever it runs, you will need to run as a super user (root).
 
 To start emulation type: 'sudo  mn'
 
@@ -86,10 +86,10 @@ Below is the main list of commands used:
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/nodes.png)
 
 * 'ports': Displays the interface of switches ports with network interfaces.
-* Links: Displays connectivity between nodes through network interfaces.
-* 'pingall':Tests connectivity between all nodes.
-* 'switch': This command allows you to turn a specificswitch on oroff.
-*'net' :  Command much like the links, however, more detailed.
+* 'Links': Displays connectivity between nodes through network interfaces.
+* 'pingall': Tests connectivity between all nodes.
+* 'switch': This command allows you to turn a specific switch on or off.
+* 'net':  Command much like the links, however, more detailed.
 * 'exit': The  exit command comes out of the emulation. 
 
 
@@ -103,41 +103,42 @@ Below is the main list of commands used:
 
 To execute specific commands for one of the hosts, informing the host name followed by the command to run. For example:
 
-* 'h1 ifconfig':Allows to verify or IP do host h1.
+* 'h1 ifconfig': Allows to verify or IP do host h1.
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/if%20config.png)
 
-* 'h1 ping  h2': The host h1 makes a  ping  for h2.
+* 'h1 ping  h2': The host h1 pings h2.
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ping.png)
 
-The **xterm** commandis used to open an individual terminal for each host.
+The **xterm** command is used to open an individual terminal for each host.
 
 * 'xterm  h1 h2': Opens one terminal for the host h1 and another to the host h2.
 
-With individual terminals, you'll have individual machines  to do whatever you want. Thus, you can place a  machine with web server and open a browser with the other to access,  you can compile your own client and server sockets for traffic generation, you can also use the **iperf**toolthat already comes available to generate traffic.
+With individual terminals, you'll have individual machines to do whatever you want. Thus, you can place a  machine with web server and open a browser with the other to access,  you can compile your own client and server sockets for traffic generation, you can also use the **iperf** tool that already comes available to generate traffic.
 
 Below is the example of individual use of h1 and h2 terminals:
 
-* Checking the IP address with the'if  config' command
+* Checking the IP address with the 'if  config' command
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/xterm_ifconfig.png)
 
-* Testing connectivity through'ping'
+* Testing connectivity through 'ping'
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/xterm_ping.png)
 
 * Testing connectivity with the **iperf** traffic generator**
 
-First you will need to place h1 as a server through the'iper-s'  command.
-Then connect to the server by eating'iperf  -c 10.0.0.1'
+First you will need to place h1 as a server through the 'iper-s'  command.
+
+Then connect to the server with the command 'iperf  -c 10.0.0.1'
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/iperf.png)
 
 
 
 
-The **mn  -C**command cleans the process information from the previous emulation. Often when you exit the  Mininet CLI with the **exit **command,some processes become active, which prevents you from performing a new emulation. If this occurs, simply run the mentioned command.
+The **mn  -C** command cleans the process information from the previous emulation. Often when you exit the  Mininet CLI (Command Line Interface) with the **exit** command, some processes become active, which prevents you from performing a new emulation. If this occurs, simply run the mentioned command.
 
 Exit Mininet and execute the cleanup:
 
