@@ -107,35 +107,35 @@ Enter the code below.
 
 ```python
 
-of the import core pox.core
-import pox.openflow.libopenflow_01 from
+from pox.core import core
+import pox.openflow.libopenflow_01 as of
 
-of pox.lib.util import dpidToStr
+from pox.lib.util import dpidToStr
 log = core.getLogger()
 
 
 
-_handle_PacketIn def (event):
-	package = event.parsed
+def _handle_PacketIn (event):
+	packet = event.parsed
 	
-	msg - de.ofp_flow_mod()
+	msg = of.ofp_flow_mod()
 	msg.connection = event.connection
-	print "switch address = ", event.connection
+	print "switch's address = ", event.connection
 	msg.match.in_port = event.port
-msg.hard_timout = 30
-	msg.match.dl_src = package.src
-	msg.match.dl_dst = package.dst
+        msg.hard_timout = 30
+	msg.match.dl_src = packet.src
+	msg.match.dl_dst = packet.dst
 	event.connection.send(msg)
 	
 	print "Dropping massage in port = ", event.port
 
-release def ():
+def launch ():
 	print ""
 	print "------------------------------------------"
-	print "|         SDN / Openflow Tutorial |"
-	imprimir "------------------------------------------"
+	print "|         SDN / Openflow Tutorial        |"
+	print "------------------------------------------"
 	print ""
-	core.openflow.addListenerByName ("PacketIn", _handle_PacketIn)
+	core.openflow.addListenerByName("PacketIn", _handle_PacketIn)
 
 ```
 
@@ -174,82 +174,80 @@ Enter the code below
 
 ```python
 
-of the import core pox.core
-import pox.openflow.libopenflow_01 from
+from pox.core import core
+import pox.openflow.libopenflow_01 as of
 
-of pox.lib.util import dpidToStr
+from pox.lib.util import dpidToStr
 log = core.getLogger()
 
 
-_handle_PacketIn def (event):
-	package = event.parsed
+
+def _handle_PacketIn (event):
+	packet = event.parsed
 	
 	
-	msg - de.ofp_flow_mod()
+	msg = of.ofp_flow_mod()
 	msg.connection = event.connection
 	msg.match.in_port = event.port
 	msg.hard_timeout = 30
-	msg.match.dl_src = package.
-
-[Previous page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Criando-sua-pr%C3%B3pria-topologia) - [Home](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/HOME---Portuguese) - [Next page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Controllers)
-Src
+	msg.match.dl_src = packet.src
 	msg.match.dl_dst = packet.dst
 	msg.actions.append(of.ofp_action_output(port = of.OFPP_ALL))
 	event.connection.send(msg)
 	
-	print "Sending massage at the door = ", event.port
+	print "Sending massage in port = ", event.port
 
-release def ():
+def launch ():
 	print ""
 	print "------------------------------------------"
-	print "|        SDN / Openflow Tutorial |"
-	imprimir "------------------------------------------"
+	print "|        SDN / Openflow Tutorial         |"
+	print "------------------------------------------"
 	print ""
-	core.openflow.addListenerByName ("PacketIn", _handle_PacketIn)
+	core.openflow.addListenerByName("PacketIn", _handle_PacketIn)
 ```
 
 To run the controller do the same previous process, navigate to the rais directory of the  pox  and run.
 
-Sudo.   /pox.py controlador2'
+`sudo pox.py controlador2`
 
 I another SSH connection load the Mininet emulation
 
-'sudo  mn  --topo=single,4 -controller=remote'
+`sudo  mn  --topo=single,4 -controller=remote`
 
 Test the connection between hosts **h2** and **h3**
 
-'h2 ping  -c 3 h3'
+`h2 ping  -c 3 h3`
 
 This controller will forward any flow
 
-! [(https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/controller_hub.png)
+![(https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/controller_hub.png)
 
 ### Example 3 (Sending selected port streams only)
 
 Let's re-create a new  controller in the **pox/ext** folder
 
-'sweat  touch controller3.py'
+`sudo touch controller3.py`
 
 Open the file with geany
 
-'sudo  geany  controller3.py'
+`sudo  geany  controller3.py`
 
 Enter the code below
 
-''python
+```python
 
-of the import core pox.core
-import pox.openflow.libopenflow_01 from
+from pox.core import core
+import pox.openflow.libopenflow_01 as of
 
-of pox.lib.util import dpidToStr
+from pox.lib.util import dpidToStr
 log = core.getLogger()
 
 
 
-_handle_PacketIn def (event):
-	package = event.parsed
+def _handle_PacketIn (event):
+	packet = event.parsed
 	
-	se event.port == 2:
+	if event.port == 2:
 		msg = of.ofp_flow_mod()
 		msg.connection = event.connection
 		msg.match.in_port = event.port
@@ -269,7 +267,7 @@ _handle_PacketIn def (event):
 		msg.actions.append(of.ofp_action_output(port = 2))
 		event.connection.send(msg)	
 		print "Sending massage in port = ", event.port
-	But:
+	else:
 		msg = of.ofp_flow_mod()
 		msg.connection = event.connection
 		msg.match.in_port = event.port
@@ -281,13 +279,13 @@ _handle_PacketIn def (event):
 	
 	
 
-release def ():
+def launch ():
 	print ""
 	print "------------------------------------------"
-	print "|        SDN / Open Stream Tutorial |"
-	imprimir "------------------------------------------"
+	print "|        SDN / Openflows Tutorial        |"
+	print "------------------------------------------"
 	print ""
-	core.openflow.addListenerByName ("PacketIn", _handle_PacketIn)
+	core.openflow.addListenerByName("PacketIn", _handle_PacketIn)
 ```
 
 
