@@ -73,7 +73,7 @@ There is a large number of network operating systems supporting OpenFlow and we 
 packet = event.parsed
 # MAC address of origin
 packet.src
-• Destination MAC address
+#Destination MAC address
 packet.dst 
 ```
 
@@ -208,7 +208,7 @@ To run the controller do the same previous process, navigate to the rais directo
 
 `sudo pox.py controlador2`
 
-I another SSH connection load the Mininet emulation
+Open another SSH connection to perform the Mininet emulation
 
 `sudo  mn  --topo=single,4 -controller=remote`
 
@@ -289,7 +289,7 @@ To run the controller do the same previous process, navigate to the rais directo
 
 `sudo pox.py controlador3`
 
-I another SSH connection load the Mininet emulation
+Open another SSH connection to perform the Mininet emulation
 
 `sudo  mn --topo=single,4 --controller=remote`
 
