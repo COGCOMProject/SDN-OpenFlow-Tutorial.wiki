@@ -47,9 +47,9 @@ ________________________________________________________________________________
 
 By default, Mininet  loads a simple topology with an  OpenFlow switch connected to the controller and two hosts, as shown in the figure below.
 
-![test](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/images/simple_topo2.png)
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/simple_topo.png)
 
-You can load other topologies by passing parameters at the time of emulation execution, however, you may have to build a topology that best fits your experiment. In the [Creating your own topology] section(https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Criando-sua-pr%C3%B3pria-topologia), you will learn this.
+You can load other topologies by passing parameters at the time of emulation execution, however, you may have to build a topology that best fits your experiment. In the [Creating your own topology](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Creating-Your-Own-Topology) section, you will learn this.
 _________________________________________________________________________________________
 ### Becoming familiar with Mininet
 
