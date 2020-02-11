@@ -302,7 +302,7 @@ Also test the connection to the other hosts
 
 ______________________________________________________________________________________
 
-[Previous page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Controle-Manual-dos-Switches) - [Home](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/HOME---Portuguese)
+[Previous page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Managing-OpenFlow-Switches) - [Home](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/HOME---English)
 
 
 
