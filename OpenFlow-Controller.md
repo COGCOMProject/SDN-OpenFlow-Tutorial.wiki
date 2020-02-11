@@ -87,18 +87,19 @@ The controller code must be placed in the directory **/pox/ext**the absolute pat
 
 We will access the directory reported above to create our first controller.
 
-'smallpox/branch  cd'
+`cd pox/ext`
+
 ### Example 1 (discarding streams)
 
 Create the controller file
 
-'sweat  touch controller1.py'
-
 This directory requires super user permission to perform any action.
+
+`sudo touch controller1.py`
 
 Open the file with geany
 
-'sudo  geany  controller1.py'
+`sudo  geany  controller1.py`
 
 Enter the code below.
 
@@ -141,21 +142,21 @@ release def ():
 
 To run the example above, return to the root directory of the pox  and perform the summing
 
-'sudo ./pox.py controlador1'
+`sudo ./pox.py controlador1`
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/Start_controller.png)
 
 Perform the topology on another SSH connection through the command
 
-'sudo  mn  --topo=single,4 -controller=remote'
+`sudo  mn  --topo=single,4 -controller=remote`
 
 Run the command below in the emulation environment
 
-'h2 ping  -c 3 h3'
+`h2 ping  -c 3 h3`
 
 The controller will discard the packets
 
-! [(https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/controller_drop.png)
+![(https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/controller_drop.png)
 
 The example above will discard any incoming flow.
 
@@ -163,22 +164,21 @@ The example above will discard any incoming flow.
 
 Let's re-create a new  controller in the **pox/ext** folder
 
-'sweat  touch controller2.py'
+`sudo  touch controller2.py`
 
 Open the file with geany
 
-'sudo  geany  controller2.py'
+`sudo  geany  controller2.py`
 
 Enter the code below
 
-''python
+```python
 
 of the import core pox.core
 import pox.openflow.libopenflow_01 from
 
 of pox.lib.util import dpidToStr
 log = core.getLogger()
-
 
 
 _handle_PacketIn def (event):
@@ -189,7 +189,7 @@ _handle_PacketIn def (event):
 	msg.connection = event.connection
 	msg.match.in_port = event.port
 	msg.hard_timeout = 30
-	msg.match.dl_src = package.___________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________ _______________________________________________________________________________
+	msg.match.dl_src = package.
 
 [Previous page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Criando-sua-pr%C3%B3pria-topologia) - [Home](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/HOME---Portuguese) - [Next page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Controllers)
 Src
