@@ -24,8 +24,10 @@ _______________________________________________________________________________
 This tutorial was divided into sections, which should be used following the order presented below:
 
 1. [Download and Installation of Mininet](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Mininet-Download-and-Instalation)
-2. [First Steps with Mininet](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Primeiros-passos-com-o-Mininet)
-3. [Creating Your Own Topology](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Creating-your-pr%C3%B3pria-topology)
+2. [First Steps with Mininet](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/First-Steps-with-MiniNet)
+3. [Creating Your Own Topology](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Creating-Your-Own-Topology)
+4. [Managing Switches](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Managing-Switches)
+5. [Controllers](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Controllers)
 ______________________________________________________________________________________________________
 
 [Next Page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Mininet-Download-and-Instalation)
