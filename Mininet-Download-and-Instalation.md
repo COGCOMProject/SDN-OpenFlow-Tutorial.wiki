@@ -4,7 +4,7 @@ There are two ways to acquire the Mininet emulation environment and the simplest
 __________________________________________
 The Image of the Mininet virtual machine is available via the link: [Mininet VM](https://github.com/mininet/mininet/releases).
 
-Download the image, click the .ofv image (Virtual Box) and import the image.
+Download the image, click the .ofv image (using Virtual Box) and import the image.
 
 Create a new adapter (configuration - network): Adapter 2 - Host-Only Adapter.
 
