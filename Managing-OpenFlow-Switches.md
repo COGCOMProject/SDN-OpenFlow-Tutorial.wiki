@@ -1,10 +1,10 @@
-# Switch management
+# OpenFlow Switch Management
 
-Make a new SSH connection, so that emulation is performed on one of the connections and swtich management is performed on another.
+Make a new SSH connection, so that emulation is performed on one of the connections and switch management is performed on another.
 
-Every process of using the switch whether for collecting information or for insertion of some control rule, will be carried out through the open virtual switch (OpenFlow Control) command .*ovs-ofctl** command.
+Every process of using the switch whether for collecting information or for insertion of some control rule, will be carried out through the **ovs-ofctl** command (Open Virtual Switch OpenFlow Control).
 
-To have access to the switch to have information or make changes you must be as a super user. So type the 'sudo su' command before executing any other command.
+To have access to the switch, to capture information or make changes, you must be as a super user. So type the 'sudo su' command before executing any other command.
 
 * **To learn more information from the ovs-ofctl command**
 
