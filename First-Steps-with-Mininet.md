@@ -1,43 +1,52 @@
 ### For Windows users:
 
-Start to virtual machine.
+Start the virtual machine.
 
 Login: _mininet_
 
 Password: _mininet_
+
+Check and configure IP addresses on the _ethx interfaces_.
+
 
 $ ifconfig  --> address list (eth0 and  loopback)
 
 
 $ sudo  dhclient  ---> sets the IP of all interfaces created on the virtual machine
 
-Check and write down the IP addresses of interfaces for SSH (Virtual Terminal) and other uses.
+Check and write down the IP addresses of interfaces for creating **SSH (Virtual Terminal)** and other uses.
 
-For convenience, create a new console (SSH) with eth0 or eth1 using  Putty  (install  Putty  if necessary).
+For convenience, create a new console (SSH) with eth0 using  Putty  (install  **Putty**  if necessary).
 
-**Puttyconfiguration parameters**:
+**Putty configuration parameters**:
 
-Host name (or IP Address): IP do eth0 ou eth1
+Host name (or IP Address): IP of eth0
 
-Option: SSH/X11 - Enable X11 forwarding
+Use option: **SSH/X11 - Enable X11 forwarding**
 
 login/ password: mininet
 
-Go to section **Starting the Mininet emulationenvironment**, start the program, test your various commands, and create some topologies.
 
 
-**Wireshark installation (traffic viewing and  OpenFlowcommands)**
+Go to section **Starting the Mininet emulation environment**, start the program, test your various commands, and create some topologies.
 
-Install Xming. Run the  Xming  that will be running in the background.
+
+
+**Wireshark installation (traffic viewing and  OpenFlow commands - used later on)**
+
+
+Install Xming. Run the  Xming in background and leave it.
 
 
 Open a new console (SSH) to run Wireshark.
 
+
 Execute o Wireshark.
+
 
 ### For Linux users:
 
-For greater flexibility in using Mininet,we recommend accessing the environment via an SSH connection.
+For greater flexibility in using Mininet, we recommend accessing the environment via an SSH connection.
 
 'ssh -And login@ip-virtual machine'
 
