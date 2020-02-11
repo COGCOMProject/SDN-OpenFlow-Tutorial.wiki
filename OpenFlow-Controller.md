@@ -67,7 +67,7 @@ There is a large number of network operating systems supporting OpenFlow and we 
 
 `event.port`
 
-* Event Sparing
+* Event Parsing
 
 ```pyhon
 packet = event.parsed
