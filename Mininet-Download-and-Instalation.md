@@ -6,7 +6,7 @@ The Image of the Mininet virtual machine is available via the link: [Mininet VM]
 
 Download the image, click the .ofv image (install Virtual Box previously) and import the image.
 
-Create a new adapter (configuration - network): Adapter 2 - Host-Only Adapter.
+On the new installed machine create a new adapter (configuration - network): Adapter 2 - type > Host-Only Adapter> .
 
 Go to the next page - [Next page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/First-steps-com-o-Mininet).
 
