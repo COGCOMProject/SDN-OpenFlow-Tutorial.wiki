@@ -35,11 +35,11 @@ NOTE: For the commands presented here, we will assume that we are emulating the 
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ping_entry.png)
 
-* **To add a flow input from h1 to h2**
+* **To add a new flow from h1 to h2**
 
 `ovs-ofctl add-flow s1 in_port=1,actions=output:2`
 
-* **To add a flow input from h1 to h2 with timeout**
+* **To add a new flow from h1 to h2 with timeout**
 
 `ovs-ofctl add-flow s1 hard_timeout=30,in_port=1,actions=output:2`
 
@@ -76,17 +76,18 @@ Run the command 'h1 ping -c3 h2' on the emulation to test the connection.
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ping_no_connection.png)
 
-Because there are no entries in the flow table, **h1** cannot communicate with **h2**
+Because there are no entriy in the flow table, **h1** cannot communicate with **h2**
 
-Let's add the entries to the **h1** flow table to **h2** and **h2** to **h1**, so we need to know which switch ports the hots are connected to.
-In the Mininet CLI enter the 'links' commands and then 'ports'
+Let's add the entries to the **h1** flow table to **h2** and **h2** flow table to **h1**, so we need to know which switch ports the hots are connected to.
+
+In the Mininet CLI enter the 'links' commands and then 'ports'.
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/links_ports.png)
 
 * With the **links** command you can see on which switch interface the hots are connected.
 * With the **ports** command you can associate the switch ports with the interfaces.
 
-Now we know that **h1** is connected to port 1 and **h2** at port 2. so we can add the entries to the flow table.
+Now we know that **h1** is connected to port 1 and **h2** to port 2, so we can add the entries to the switch flow table.
 
 `ovs-ofctl add-flow s1 in_port=1,actions=output:2`
 
@@ -107,11 +108,11 @@ ________________________________________________________________________________
 
 ## Challenge
 
-1. Perform linear topology and add communication rules between **h1** and **h3** and also between **h2** and **h5**
+1. Install the linear topology and add flow rules between **h1** and **h3** and also between **h2** and **h5**
 
 Note that for each path switch you need to add an entry for the rule.
 
-2. Run the tree topology and add communication rules between **h1** and **h16**
+2. Run the tree topology and add flow rules between **h1** and **h16**
 
 ______________________________________________________________________________________
 
