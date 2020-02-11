@@ -69,7 +69,7 @@ There is a large number of network operating systems supporting OpenFlow and we 
 
 * Event Parsing
 
-```pyhon
+```python
 packet = event.parsed
 # MAC address of origin
 packet.src
@@ -104,7 +104,7 @@ Enter the code below.
 
 
 
-''python
+```python
 
 of the import core pox.core
 import pox.openflow.libopenflow_01 from
@@ -143,7 +143,7 @@ To run the example above, return to the root directory of the pox  and perform t
 
 'sudo ./pox.py controlador1'
 
-! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/Start_controller.png)
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/Start_controller.png)
 
 Perform the topology on another SSH connection through the command
 
