@@ -48,7 +48,7 @@ Execute o Wireshark.
 
 For greater flexibility in using Mininet, we recommend accessing the environment via an SSH connection.
 
-'ssh -And login@ip-virtual machine'
+`ssh -Y login@ip-maquina-virtual`
 
 The -Y parameter allows you to open graphics resources available on the virtual machine, such as  Wireshark.
 ________________________________________________________________________________________
