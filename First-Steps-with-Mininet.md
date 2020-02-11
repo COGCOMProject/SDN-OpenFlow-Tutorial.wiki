@@ -161,4 +161,4 @@ ___________________________________________________________
 
 _________________________________________________________________________________________________________________
 
-[Previous page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Download-e-Instala%C3%A7%C3%A3o-do-Mininet) - [Home](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki) - [Next page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Creating-your-pr%C3%B3pria-topology)
+[Previous page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Download-e-Instala%C3%A7%C3%A3o-do-Mininet) - [Home](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/HOME---English) - [Next page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Creating-Your-Own-Topology)
