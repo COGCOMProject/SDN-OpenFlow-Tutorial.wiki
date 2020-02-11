@@ -8,7 +8,7 @@ Download the image, click the .ofv image (install Virtual Box previously) and im
 
 On the new installed machine create a new adapter (configuration - network): Adapter 2 - type  _Host-Only Adapter_ .
 
-Go to the next page - [Next page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/First-steps-com-o-Mininet).
+Go to the next page - [Next page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/First-Steps-with-Mininet).
 
 
 ### Option 02 - Install Mininet from the source code.
