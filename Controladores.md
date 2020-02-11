@@ -103,6 +103,7 @@ import pox.openflow.libopenflow_01 as of
 from pox.lib.util import dpidToStr
 log = core.getLogger()
 
+
 def _handle_PacketIn (event):
 	packet = event.parsed
 	
@@ -167,6 +168,7 @@ import pox.openflow.libopenflow_01 as of
 from pox.lib.util import dpidToStr
 log = core.getLogger()
 
+
 def _handle_PacketIn (event):
 	packet = event.parsed
 	
@@ -224,6 +226,7 @@ import pox.openflow.libopenflow_01 as of
 
 from pox.lib.util import dpidToStr
 log = core.getLogger()
+
 
 def _handle_PacketIn (event):
 	packet = event.parsed
