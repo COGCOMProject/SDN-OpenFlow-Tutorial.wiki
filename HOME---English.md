@@ -21,7 +21,7 @@ _______________________________________________________________________________
 
 ## Content
 
-This tutorial was divided into sections, which should be used following the order presented below:
+This tutorial is divided into sections, which should be used following the order presented below:
 
 1. [Download and Installation of Mininet](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Mininet-Download-and-Instalation)
 2. [First Steps with Mininet](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/First-Steps-with-MiniNet)
