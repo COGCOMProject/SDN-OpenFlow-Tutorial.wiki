@@ -116,7 +116,7 @@ Note that for each path switch you need to add an entry for the rule.
 
 ______________________________________________________________________________________
 
-[Previous page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Creating-Your-Own-Topology) - [Home](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/HOME---English) - [Next page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Controllers)
+[Previous page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Creating-Your-Own-Topology) - [Home](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/HOME---English) - [Next page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/OpenFlow-Controller)
 
 
 
