@@ -10,7 +10,7 @@ To have access to the switch to have information or make changes you must be as 
 
 `ovs-ofctl --help`
 
-! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ovs-ofctl%20help.png)
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ovs-ofctl%20help.png)
 
 
 
@@ -33,7 +33,7 @@ NOTE: For the commands presented here, we will assume that we are emulating the 
 
 ### Adding and removing entries on the switch:
 
-! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ping_entry.png)
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ping_entry.png)
 
 * **To add a flow input from h1 to h2**
 
@@ -68,20 +68,20 @@ Make a new ssh connection to the emulation environment and run the 'sudo su' com
 
 Run the 'ovs-ofctl dump-flows s1' command to view the switch flow table.
 
-! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/flows_no_entry.png)
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/flows_no_entry.png)
 
 Note that the flow table is empty.
 
 Run the command 'h1 ping -c3 h2' on the emulation to test the connection.
 
-! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ping_no_connection.png)
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ping_no_connection.png)
 
 Because there are no entries in the flow table, **h1** cannot communicate with **h2**
 
 Let's add the entries to the **h1** flow table to **h2** and **h2** to **h1**, so we need to know which switch ports the hots are connected to.
 In the Mininet CLI enter the 'links' commands and then 'ports'
 
-! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/links_ports.png)
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/links_ports.png)
 
 * With the **links** command you can see on which switch interface the hots are connected.
 * With the **ports** command you can associate the switch ports with the interfaces.
@@ -94,13 +94,13 @@ Now we know that **h1** is connected to port 1 and **h2** at port 2. so we can a
 
 Checking the entries in the 'ovs-ofctl dump-flows s1' flow table
 
-! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/flows_entry.png)
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/flows_entry.png)
 
 * The flow table displays the rules we added earlier.
 
 Let's test connectivity again with the command 'h1 ping -c 3 h2'
 
-! [](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ping_entry.png)
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ping_entry.png)
 
 
 _________________________________________________________________________________________________
