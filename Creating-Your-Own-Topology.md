@@ -163,4 +163,4 @@ At the end of the last section, we show how to run through the **mn** command, t
 
 _______________________________________________________________________________________________
 
-[Previous page] (https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Primeiros-passos-com-o-Mininet) - [Home](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki) - [Next page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Control-Manual-dos-Switches)
+[Previous page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/First-Steps-with-Mininet) - [Home](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/HOME---English) - [Next page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Managing-Switches)
