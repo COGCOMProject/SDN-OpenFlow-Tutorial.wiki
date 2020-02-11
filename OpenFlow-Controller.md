@@ -114,7 +114,6 @@ from pox.lib.util import dpidToStr
 log = core.getLogger()
 
 
-
 def _handle_PacketIn (event):
 	packet = event.parsed
 	
@@ -156,7 +155,7 @@ Run the command below in the emulation environment
 
 The controller will discard the packets
 
-![(https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/controller_drop.png)
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/controller_drop.png)
 
 The example above will discard any incoming flow.
 
@@ -179,7 +178,6 @@ import pox.openflow.libopenflow_01 as of
 
 from pox.lib.util import dpidToStr
 log = core.getLogger()
-
 
 
 def _handle_PacketIn (event):
@@ -220,7 +218,7 @@ Test the connection between hosts **h2** and **h3**
 
 This controller will forward any flow
 
-![(https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/controller_hub.png)
+![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/controller_hub.png)
 
 ### Example 3 (Sending selected port streams only)
 
@@ -277,8 +275,6 @@ def _handle_PacketIn (event):
 		event.connection.send(msg)	
 		print "Dropping massage in port = ", event.port	
 	
-	
-
 def launch ():
 	print ""
 	print "------------------------------------------"
@@ -291,22 +287,22 @@ def launch ():
 
 To run the controller do the same previous process, navigate to the rais directory of the  pox  and run.
 
-Sudo.   /pox.py controlador3'
+`sudo pox.py controlador3`
 
 I another SSH connection load the Mininet emulation
 
-'sudo  mn  --topo=single,4 -controller=remote'
+`sudo  mn --topo=single,4 --controller=remote`
 
 Test the connection between hosts **h2** and **h4**
 
-'h2 ping  -c 3 h4'
+`h2 ping  -c 3 h4`
 
 Also test the connection to the other hosts
 
 
 ______________________________________________________________________________________
 
-[Previous page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Controle-Manual-dos-Switches) - [Home](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/HOME---Portuguese) - [Next page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Controllers)
+[Previous page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Controle-Manual-dos-Switches) - [Home](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/HOME---Portuguese)
 
 
 
