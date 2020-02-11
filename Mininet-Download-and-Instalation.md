@@ -1,4 +1,4 @@
-There are two ways to acquire the Mininet emulation environment and the simplest is by downloading the ready-made virtual machine (recomended). The other way is by configuring the virtual environment itself.
+There are two ways to acquire the Mininet emulation environment and the simplest is by downloading the ready-made virtual machine (recommended). The other way is by configuring the virtual environment itself.
 
 ### Option 01 - Download the Ready Mininet Environment (recommended)
 __________________________________________
