@@ -28,7 +28,8 @@ This tutorial was divided into sections, which should be used following the orde
 3. [Creating Your Own Topology](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Creating-your-pr%C3%B3pria-topology)
 ______________________________________________________________________________________________________
 
-[Next page] (https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Mininet-Download-and-Instalation)
+[Next Page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Mininet-Download-and-Instalation)
+
 
 
 
