@@ -1,6 +1,6 @@
 # Topologia Simples
 
-Nesta seção construiremos de maneira diferente a topologia simples que foi utilizada nos exemplos anteriores, ela contem toda a informação necessária para a compreensão de como uma topologia geral pode ser implementada.
+Nesta seção construiremos de maneira diferente a topologia simples que foi utilizada nos exemplos anteriores, ela contem toda a informação necessária para a compreensão de como qualquer topologia pode ser implementada.
 
 A API do Mininet usa por padrão a linguagem Python. Assim, todos os exemplos fornecidos neste tutorial estão escritos em Python. A linguagem Python é simples de aprender e programar e é esperado que quem for utilizar o ambiente de emulação tenha também uma compreensão minima de programação e POO.  
 
