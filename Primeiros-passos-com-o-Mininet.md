@@ -13,7 +13,7 @@ $ sudo dhclient ---> define o IP  de todas as interfaces criadas na máquina vir
 
 Verifique e anote os endereços IP das interfaces para SSH (terminal Virtual) e outros usos.
 
-Para maior comodidade, crie um novo console (SSH) com eth0 ou eth1 usando o Putty (instale o Putty se necessário).
+Para maior comodidade, abra um novo console (SSH) com eth0 ou eth1 usando o Putty (instale o Putty se necessário).
 
 **Parâmetros de configuração do Putty**:
 
@@ -26,12 +26,12 @@ login/ password: mininet
 Vá para seção **Iniciando o ambiente de emulação do Mininet**, inicie o programa, teste seus diversos comandos e crie algumas topologias.
 
 
-**Instalação do Wireshark (visualização do tráfego e comandos OpenFlow)**
+**Inicialização do Wireshark (visualização do tráfego e comandos OpenFlow)**
 
 Instale o Xming. Execute o Xming que ficara rodando em background.
 
 
-Abra uma nova console (SSH) para executar o Wireshark.
+Abra um novo console (SSH) para executar o Wireshark.
 
 Execute o Wireshark. 
 
