@@ -212,7 +212,7 @@ Se fizermos uma comparação entre as duas topologias apresentadas, vermos que h
 
 De ´from mininet.node import Controller, OVSKernelSwitch´ para `from mininet.node import RemoteController, OVSKernelSwitch`
 
-**Criação do controlador**
+**Definição do controlador**
 
 De `c1 = net.addController( 'c1', controller=Controller)` para `c1 = net.addController( 'c1', controller=RemoteController, ip='127.0.0.1', port=6633)`
 
