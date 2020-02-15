@@ -161,6 +161,63 @@ ________________________________________________________________________________
 
 No final da ultima seção, nós mostramos como executar através do comando **mn**, as topologias simples com 4 hosts, linear e arvore. Com base do código acima crie as 3 topologias apresentadas na seção anterior.
 
+______________________________________________________________________________________
+
+### Informações adicionais
+
+Nesta seção nós aprendemos como criar topologias para a customização dos experimentos, porém, a topologia simples apresentada acima não se conecta a controladores remotos. Por esta razão nós deixaremos um exemplo de como criar uma topologia para a utilização com controladores remotos.
+
+```python
+#! /usr/bin/python
+
+from mininet.net import Mininet
+from mininet.node import RemoteController, OVSKernelSwitch
+from mininet.link import TCLink
+from mininet.cli import CLI
+
+
+print "*** Create a network"
+net = Mininet(link=TCLink, switch=OVSKernelSwitch)
+
+print "*** Adding controller"
+c1 = net.addController( 'c1', controller=RemoteController, ip='127.0.0.1', port=6633)
+
+print "Adding hosts"
+print "h1 h2"
+h1 = net.addHost('h1', ip='10.0.0.1/8')
+h2 = net.addHost('h2', ip='10.0.0.2/8')
+
+print "Adding switch"
+print "s1"
+s1 = net.addSwitch('s1')
+
+print "Adding links"
+net.addLink(h1, s1)
+net.addLink(h2, s1)
+
+print "Starting network"
+net.build()
+net.start()
+
+print "Running CLI"
+CLI(net)
+
+print "Stopping network"
+net.stop()
+```
+
+Se fizermos uma comparação entre as duas topologias apresentadas, vermos que houve apenas duas mudanças.
+
+**Cabeçalho**
+
+De ´from mininet.node import Controller, OVSKernelSwitch´ para `from mininet.node import RemoteController, OVSKernelSwitch`
+
+**Criação do controlador**
+
+De `c1 = net.addController( 'c1', controller=Controller)` para `c1 = net.addController( 'c1', controller=RemoteController, ip='127.0.0.1', port=6633)`
+
+Nós vermos como criar controladores remotos na seção [Controladores](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Controladores).
+
 _______________________________________________________________________________________________
 
 [Página anterior](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Primeiros-passos-com-o-Mininet) - [Página inicial](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/HOME---Portuguese) - [Próxima pagina](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Controle-Manual-dos-Switches)
