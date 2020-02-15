@@ -163,4 +163,61 @@ At the end of the last section, we show how to run through the **mn** command, t
 
 _______________________________________________________________________________________________
 
+### Additional Information
+
+In this section we learn how to create topologies for the customization of experiments, however, the simple topology presented above does not connect to remote controllers. For this reason we will leave an example of how to create a topology for use with remote controllers.
+
+```python
+#! /usr/bin/python
+
+from mininet.net import Mininet
+from mininet.node import RemoteController, OVSKernelSwitch
+from mininet.link import TCLink
+from mininet.cli import CLI
+
+
+print "*** Create a network"
+net = Mininet(link=TCLink, switch=OVSKernelSwitch)
+
+print "*** Adding controller"
+c1 = net.addController( 'c1', controller=RemoteController, ip='127.0.0.1', port=6633)
+
+print "Adding hosts"
+print "h1 h2"
+h1 = net.addHost('h1', ip='10.0.0.1/8')
+h2 = net.addHost('h2', ip='10.0.0.2/8')
+
+print "Adding switch"
+print "s1"
+s1 = net.addSwitch('s1')
+
+print "Adding links"
+net.addLink(h1, s1)
+net.addLink(h2, s1)
+
+print "Starting network"
+net.build()
+net.start()
+
+print "Running CLI"
+CLI(net)
+
+print "Stopping network"
+net.stop()
+```
+
+If we make a comparison between the two presented topologies, we see that there were only two changes.
+
+**Header**
+
+from ´from mininet.node import Controller, OVSKernelSwitch´ to `from mininet.node import RemoteController, OVSKernelSwitch`
+
+**Controller definition**
+
+from `c1 = net.addController( 'c1', controller=Controller)` to `c1 = net.addController( 'c1', controller=RemoteController, ip='127.0.0.1', port=6633)`
+
+We will see how to create remote controllers in the section [OpenFlow Controller](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/OpenFlow-Controller)
+
+_______________________________________________________________________________________________
+
 [Previous page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/First-Steps-with-Mininet) - [Home](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/HOME---English) - [Next page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Managing-OpenFlow-Switches)
