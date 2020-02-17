@@ -28,6 +28,7 @@ This tutorial is divided into sections, which should be used following the order
 3. [Creating Your Own Topology](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Creating-Your-Own-Topology)
 4. [Managing OpenFlow Switches](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Managing-OpenFlow-Switches)
 5. [OpenFlow Controller](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/OpenFlow-Controller)
+6. [Appendix A (Removing Flow Table Entries)](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Appendix-A-(Removing-Flow-Table-Entries))
 ______________________________________________________________________________________________________
 
 [Next Page](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Mininet-Download-and-Instalation)
