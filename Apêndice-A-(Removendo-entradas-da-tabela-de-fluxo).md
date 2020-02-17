@@ -34,4 +34,4 @@ event.connection.send(msg)
 
 ______________________________________________________________________________________
 
-[Página anterior](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Controladores) - [Página inicial](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/HOME---Portuguese) - [Próxima pagina](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Ap%C3%AAndice-A-(Removendo-entradas-da-tabela-de-fluxo))
+[Página anterior](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/Controladores) - [Página inicial](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/wiki/HOME---Portuguese) 
