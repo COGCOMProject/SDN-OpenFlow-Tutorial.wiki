@@ -1,6 +1,6 @@
 # Removing Flow Table Entries
 
-** Action **
+**Action**
 
 * Action to remove an entry in the flow table
 
