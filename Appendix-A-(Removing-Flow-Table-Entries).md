@@ -2,13 +2,13 @@
 
 **Action**
 
-* Action to remove an entry in the flow table
+* Action to remove an entry in flow table
 
 ```python
 msg.command = of.OFPFC_DELETE
 ```
 
-To remove an entry in the flow table it is necessary that the conditions of ** match ** in the removal message are identical to the entry in the flow table.
+To remove an entry in the flow table it is necessary that the conditions of **match** in the removal message are identical to the entry in the flow table.
 
 Take for example the following entry
 
