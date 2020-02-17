@@ -21,7 +21,7 @@ msg.actions.append(of.ofp_action_output(port = 4))
 event.connection.send(msg)
 ```
 
-Para remover a entrada acima basta colocar a seguinte linha de código
+To remove the above entry just place the following line of code
 
 ```python
 msg.connection = event.connection
