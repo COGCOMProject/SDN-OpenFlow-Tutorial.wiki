@@ -1,4 +1,4 @@
-# Welcome to the SDN tutorial - OpenFlow
+# Welcome to the SDN - OpenFlow tutorial
 ------------------------------------------------------------------------------------------------------------
 This material aims to offer a simplified and direct approach to experimentation in software-defined networks through the Mininet emulation environment. We hope that through it you can quickly become productive.
 ________________________________________________________________________________
