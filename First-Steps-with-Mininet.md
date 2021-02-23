@@ -127,7 +127,10 @@ Below is the example of individual use of h1 and h2 terminals:
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/xterm_ping.png)
 
-* Measuring connectivity bandwidth with the **iperf** traffic generator**
+* Measuring throughput between hosts (h1 and h2) with the **iperf** traffic generator**
+
+Iperf is a tool for performing network throughput measurements.
+It can test either TCP or UDP throughput.  To perform an Iperf test the user must establish both a server (to discard traffic) and a client (to generate traffic).
 
 
 First, you will need to place h1 as a server through the 'iper-s'  command.
