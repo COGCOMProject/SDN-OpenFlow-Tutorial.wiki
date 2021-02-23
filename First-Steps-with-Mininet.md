@@ -147,7 +147,7 @@ Exit Mininet and execute the cleanup:
 
 * `exit`: exits Mininet
 
-* `sudo mn -C`: Mininet cleanup
+* `sudo mn -c`: Mininet cleanup
 
 
 ___________________________________________________________
