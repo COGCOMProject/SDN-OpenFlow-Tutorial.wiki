@@ -127,15 +127,14 @@ Below is the example of individual use of h1 and h2 terminals:
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/xterm_ping.png)
 
-* Testing connectivity with the **iperf** traffic generator**
+* Measuring connectivity bandwidth with the **iperf** traffic generator**
 
-First you will need to place h1 as a server through the 'iper-s'  command.
+
+First, you will need to place h1 as a server through the 'iper-s'  command.
 
 Then connect to the server with the command 'iperf  -c 10.0.0.1'
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/iperf.png)
-
-
 
 
 The **mn  -C** command cleans the process information from the previous emulation. Often when you exit the  Mininet CLI (Command Line Interface) with the **exit** command, some processes become active, which prevents you from performing a new emulation. If this occurs, simply run the mentioned command.
