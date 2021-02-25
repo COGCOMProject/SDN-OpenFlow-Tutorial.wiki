@@ -15,7 +15,7 @@ Install the **Geany** editor if you haven't already installed it.
 
 * 'sudo apt-get install geany'.
 
-To create a new topology.
+To create a new file hosting a topology script in Python.
 
 * `touch simple_topo.py`.
 
