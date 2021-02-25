@@ -13,7 +13,7 @@ Create a new terminal with **Putty**.
 
 Install the **Geany** editor if you haven't already installed it.
 
-* 'sudo app-get install geany'.
+* 'sudo apt-get install geany'.
 
 To create a new topology.
 
