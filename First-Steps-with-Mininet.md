@@ -113,9 +113,10 @@ To execute specific commands for one of the hosts, informing the host name follo
 
 The **xterm** command is used to open an individual terminal for each host.
 
+* From MiniNet console
 * 'xterm  h1 h2': Opens one terminal for the host h1 and another to the host h2.
 
-With individual terminals, you'll have individual machines to do whatever you want. Thus, you can place a  machine with web server and open a browser with the other to access,  you can compile your own client and server sockets for traffic generation, you can also use the **iperf** tool that already comes available to generate traffic.
+With individual terminals, you'll have individual machines to do whatever you want. Thus, you can place a  machine with web server and open a browser with the other to access it,  you can compile your own client and server sockets for traffic generation, you can also use the **iperf** tool that already comes available to generate traffic.
 
 Below is the example of individual use of h1 and h2 terminals:
 
