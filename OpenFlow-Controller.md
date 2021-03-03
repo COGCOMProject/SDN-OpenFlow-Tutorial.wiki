@@ -141,7 +141,7 @@ def launch ():
 
 To run the example above, return to the root directory of the pox  and execute the instruction:
 
-`sudo ./pox.py controlador1`
+`sudo ./pox.py controller1`
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/Start_controller.png)
 
