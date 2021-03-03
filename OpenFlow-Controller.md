@@ -1,23 +1,23 @@
 # Creating your own controllers
 
-This is one of the most important sections of this tutorial and in it you will learn how to build and run your own OpenFlow controller.
+This is one of the most important sections of this tutorial, and you will learn how to build and run your own OpenFlow controller.
 
 Although you can manually manage all OpenFlow switches, this is not a productive activity. Think about the work of inserting and removing flow rules in a topology with more than 3 switches. Thus, the best alternative is to use a kind of driver to program the network effectively.
 
 # OpenFlow Controller
 
-An **OpenFlow Controller** is a logically centralized program used to configure OpenFlow network devices (switches, access points, other), with the aim of updating the flow table to determine all the communication logic from an user application program. In summary, the controller defines by program all aspects of networking operation (control and data planes) on behalf of a user application.
+An **OpenFlow Controller** is a logically centralized program used to configure OpenFlow network devices (switches, access points, other) to update the flow table to determine all the communication logic from a user application program. In summary, the controller defines by program all aspects of networking operation (control and data planes) on behalf of a user application.
 
-Communication between the controller and OpenFlow network devices occur through **OF (OpenFlow)** messages of the OpenFlow protocol and are treated as events.
+Communication between the controller and OpenFlow network devices occurs through **OF (OpenFlow)** messages of the OpenFlow protocol and are treated as events.
 
 
-In some specific cases (like in this tutorial), the Network Operating System (NOS) used is the controller and any program may control the OpenFlow equipment (switch) by using the NOS programming interface (API).
+In some specific cases (like in this tutorial), the Network Operating System (NOS) used is the controller, and any program may control the OpenFlow equipment (switch) by using the NOS programming interface (API).
 
 
 
 ## POX NOS Controller
 
-There is a large number of network operating systems supporting OpenFlow and we will use **POX**, as it uses the Python language with its API (Application Programming Interface) and has been pre-installed on Mininet by default.
+There are many network operating systems supporting OpenFlow. We will use **POX**, as it uses the Python language with its API (Application Programming Interface) and has been pre-installed on Mininet by default.
 
 ### POX API
 
@@ -81,11 +81,11 @@ ________________________________________________________________________________
 
 ## Creating Your Own Controller
 
-Make a new SSH connection on mininet  for controller utilization.
+Make a new SSH connection (console) on the mininet for controller utilization.
 
-The controller code must be placed in the directory **/pox/ext**the absolute path is **/home/mininet/pox/ext**.
+The controller code must be placed in the directory **/pox/ext**. The absolute path is **/home/mininet/pox/ext**.
 
-We will access the directory reported above to create our first controller.
+We will access the directory to create our first controller.
 
 `cd pox/ext`
 
@@ -93,11 +93,11 @@ We will access the directory reported above to create our first controller.
 
 Create the controller file
 
-This directory requires super user permission to perform any action.
+This directory requires superuser permission to perform any action.
 
 `sudo touch controller1.py`
 
-Open the file with geany
+Open the file with **geany**
 
 `sudo  geany  controller1.py`
 
@@ -139,21 +139,21 @@ def launch ():
 ```
 
 
-To run the example above, return to the root directory of the pox  and perform the summing
+To run the example above, return to the root directory of the pox  and execute the instruction:
 
 `sudo ./pox.py controlador1`
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/Start_controller.png)
 
-Perform the topology on another SSH connection through the command
+Create the MiniNet topology on another SSH connection (console) using the command
 
 `sudo  mn  --topo=single,4 -controller=remote`
 
-Run the command below in the emulation environment
+Run the command below in the emulation environment (**MiniNet CLI**):
 
 `h2 ping  -c 3 h3`
 
-The controller will discard the packets
+The controller will discard the packets.
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/controller_drop.png)
 
@@ -161,11 +161,11 @@ The example above will discard any incoming flow.
 
 ### Example 2 (Transmitting all HUB streams)
 
-Let's re-create a new  controller in the **pox/ext** folder
+Let's create a new  controller in the **pox/ext** folder:
 
 `sudo  touch controller2.py`
 
-Open the file with geany
+Open the file with **geany**
 
 `sudo  geany  controller2.py`
 
@@ -204,11 +204,11 @@ def launch ():
 	core.openflow.addListenerByName("PacketIn", _handle_PacketIn)
 ```
 
-To run the controller do the same previous process, navigate to the rais directory of the  pox  and run.
+To run the controller, do the same as previously, go to the pox's root directory and run.
 
 `sudo pox.py controlador2`
 
-Open another SSH connection to perform the Mininet emulation
+Open another SSH connection to execute the MiniNet emulation
 
 `sudo  mn  --topo=single,4 -controller=remote`
 
@@ -216,21 +216,21 @@ Test the connection between hosts **h2** and **h3**
 
 `h2 ping  -c 3 h3`
 
-This controller will forward any flow
+This controller will forward any flow.
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/controller_hub.png)
 
 ### Example 3 (Sending selected port streams only)
 
-Let's re-create a new  controller in the **pox/ext** folder
+Let's create a new  controller in the **pox/ext** folder:
 
 `sudo touch controller3.py`
 
-Open the file with geany
+Open the file with **geany**
 
 `sudo  geany  controller3.py`
 
-Enter the code below
+Enter the code below:
 
 ```python
 
@@ -285,11 +285,11 @@ def launch ():
 ```
 
 
-To run the controller do the same previous process, navigate to the rais directory of the  pox  and run.
+To run the controller, follow the previous steps, navigate to the pox's root directory, and run.
 
-`sudo pox.py controlador3`
+`sudo pox.py controller3`
 
-Open another SSH connection to perform the Mininet emulation
+Open another SSH connection (console) to execute the Mininet emulation.
 
 `sudo  mn --topo=single,4 --controller=remote`
 
@@ -297,7 +297,7 @@ Test the connection between hosts **h2** and **h4**
 
 `h2 ping  -c 3 h4`
 
-Also test the connection to the other hosts
+Test also the connection to the other hosts.
 
 
 ______________________________________________________________________________________
