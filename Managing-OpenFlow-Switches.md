@@ -72,15 +72,15 @@ Run the 'ovs-ofctl dump-flows s1' command to view the switch flow table.
 
 Note that the flow table is empty.
 
-Run the command 'h1 ping -c3 h2' on the emulation to test the connection.
+Run the command 'h1 ping -c3 h2' on the **MiniNet CLI terminal** to test the connection.
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/ping_no_connection.png)
 
-Because there are no entriy in the flow table, **h1** cannot communicate with **h2**
+Because there are no entries in the flow table, **h1** cannot communicate with **h2**
 
-Let's add the entries to the **h1** flow table to **h2** and **h2** flow table to **h1**, so we need to know which switch ports the hots are connected to.
+Let's add the entries to the **h1 flow table** to reach **h2** and **h2 flow table** flow table to reach **h1**, so we need to know which switch ports the hots are connected to.
 
-In the Mininet CLI enter the 'links' commands and then 'ports'.
+In the **Mininet CLI** enter the 'links' commands and then 'ports'.
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/links_ports.png)
 
