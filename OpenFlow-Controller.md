@@ -30,7 +30,7 @@ There are many network operating systems supporting OpenFlow. We will use **POX*
 
 **Matches**
 
-* Match by input port
+* Match by the input port
 
 `match.in_port`
 
@@ -145,9 +145,9 @@ To run the example above, return to the root directory of the pox  and execute t
 
 ![](https://github.com/COGCOMProject/SDN-OpenFlow-Tutorial/blob/master/imagens/Start_controller.png)
 
-Create the MiniNet topology on another SSH connection (console) using the command
+Create the MiniNet topology on another SSH connection (console) using the command (remember to eventually execute MiniNet exit and cleanup--> `mininet: exit`; `$ sudo mn -c`):
 
-`sudo  mn  --topo=single,4 -controller=remote`
+`sudo  mn  --topo=single,4 --controller=remote`
 
 Run the command below in the emulation environment (**MiniNet CLI**):
 
@@ -206,11 +206,11 @@ def launch ():
 
 To run the controller, do the same as previously, go to the pox's root directory and run.
 
-`sudo pox.py controlador2`
+`sudo pox.py controller2`
 
 Open another SSH connection to execute the MiniNet emulation
 
-`sudo  mn  --topo=single,4 -controller=remote`
+`sudo  mn  --topo=single,4 --controller=remote`
 
 Test the connection between hosts **h2** and **h3**
 
