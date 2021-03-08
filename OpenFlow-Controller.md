@@ -224,6 +224,8 @@ This controller will forward any flow.
 
 ### Example 3 (Sending selected port streams only)
 
+Shutdown the previous controller (`controller2`) with `ctrl C` to keep using the same console or open a new console.
+
 Let's create a new  controller in the **pox/ext** folder:
 
 `sudo touch controller3.py`
