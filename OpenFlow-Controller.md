@@ -291,7 +291,7 @@ def launch ():
 
 To run the controller, follow the previous steps, navigate to the pox's root directory, and run.
 
-`sudo pox.py controller3`
+`sudo ./pox.py controller3`
 
 Open another SSH connection (console) to execute the Mininet emulation.
 
