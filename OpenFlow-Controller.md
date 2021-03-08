@@ -161,6 +161,8 @@ The example above will discard any incoming flow.
 
 ### Example 2 (Transmitting all HUB streams)
 
+Shutdown the previous controller (`controller1`) with `ctrl C` to keep using the same console or open a new console.
+
 Let's create a new  controller in the **pox/ext** folder:
 
 `sudo  touch controller2.py`
@@ -204,9 +206,9 @@ def launch ():
 	core.openflow.addListenerByName("PacketIn", _handle_PacketIn)
 ```
 
-To run the controller, do the same as previously, go to the pox's root directory and run.
+To run the controller, do the same as previously, go to the pox's root directory and run:
 
-`sudo pox.py controller2`
+`sudo ./pox.py controller2`
 
 Open another SSH connection to execute the MiniNet emulation
 
